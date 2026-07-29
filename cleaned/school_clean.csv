@@ -1,0 +1,701 @@
+county,academic_year,urn,schname,town,pcode,totpups,att8scr,p8mea
+Norfolk,2021-2022,138758,Acle Academy,Norwich,NR13 3ER,523,47.9,0.19
+Norfolk,2021-2022,135066,Acorn Park School,Norwich,NR16 2HU,94,7.1,NP
+Norfolk,2021-2022,145089,Alderman Peel High School,Wells-next-the-Sea,NR23 1RB,559,41.7,-0.35
+Norfolk,2021-2022,121250,All Saints School,Norwich,NR12 0DJ,73,17.1,NP
+Norfolk,2021-2022,146059,Archbishop Sancroft High School (A Church of England Academy),Harleston,IP20 9DD,494,47.3,-0.09
+Norfolk,2021-2022,146626,Argyll House,NA,NR27 9JN,4,SUPP,NP
+Norfolk,2021-2022,140534,Attleborough Academy,Attleborough,NR17 2AJ,849,47.3,0.22
+Norfolk,2021-2022,121229,Aurora Eccles School,NA,NR15 2NZ,153,4.3,NP
+Norfolk,2021-2022,134978,Avocet House,Heckingham,NR14 6QP,6,SUPP,NP
+Norfolk,2021-2022,121164,Aylsham High School,Norwich,NR11 6AN,1099,52.4,-0.02
+Norfolk,2021-2022,146063,Broadland High Ormiston Academy,Norwich,NR12 8QN,730,52.5,0.11
+Norfolk,2021-2022,141331,Caister Academy,Great Yarmouth,NR30 5LS,698,46.4,-0.08
+Norfolk,2021-2022,121260,Chapel Green School,Old Buckenham,NR17 1RF,128,SUPP,SUPP
+Norfolk,2021-2022,145529,Churchill Park Complex Needs School,King's Lynn,PE30 4RP,219,NE,NE
+Norfolk,2021-2022,135904,City Academy Norwich,Norwich,NR4 7LP,682,35.4,-0.64
+Norfolk,2021-2022,141269,"City of Norwich School, An Ormiston Academy",Norwich,NR4 6PP,1751,48.6,-0.04
+Norfolk,2021-2022,121261,The Clare School,Norwich,NR4 7AU,115,SUPP,SUPP
+Norfolk,2021-2022,140364,Cliff Park Ormiston Academy,Great Yarmouth,NR31 6TA,829,38.4,-0.4
+Norfolk,2021-2022,137431,Cromer Academy,Cromer,NR27 0EX,670,52.4,0.24
+Norfolk,2021-2022,144316,Dereham Neatherd High School,Dereham,NR20 3AX,1165,52.8,0.38
+Norfolk,2021-2022,137092,Diss High School,Diss,IP22 4DH,919,48.3,-0.2
+Norfolk,2021-2022,145196,Downham Market Academy,Downham Market,PE38 9LL,1119,46.9,-0.13
+Norfolk,2021-2022,148859,Duke of Lancaster School,Fakenham,NR21 9DQ,NEW,NA,NA
+Norfolk,2021-2022,139099,Eaton Hall Specialist Academy,Norwich,NR4 7BU,55,SUPP,SUPP
+Norfolk,2021-2022,139572,Fakenham Academy,Fakenham,NR21 9QT,794,41.9,-0.45
+Norfolk,2021-2022,145501,Flegg High Ormiston Academy,Great Yarmouth,NR29 4QD,805,49.9,-0.24
+Norfolk,2021-2022,145776,Framingham Earl High School,Norwich,NR14 7QP,801,56.4,0.37
+Norfolk,2021-2022,121256,Fred Nicholson School,Dereham,NR19 1JB,174,NE,NE
+Norfolk,2021-2022,135859,Future Education,Norwich,NR5 8EG,34,4,NP
+Norfolk,2021-2022,142883,Great Yarmouth Charter Academy,Great Yarmouth,NR30 4LS,846,44.9,0.41
+Norfolk,2021-2022,121222,Gresham's School,NA,NR25 6EA,914,37,NP
+Norfolk,2021-2022,121257,Hall School,Norwich,NR6 7AD,90,SUPP,SUPP
+Norfolk,2021-2022,121264,"Harford Manor School, Norwich",Norwich,NR2 2LN,99,SUPP,SUPP
+Norfolk,2021-2022,149197,The Harleston Sancroft Academy (a 3-16 Church of England School),Harleston,IP20 9DD,NEW,NA,NA
+Norfolk,2021-2022,138039,Hellesdon High School,Norwich,NR6 5SB,1568,42.5,-0.64
+Norfolk,2021-2022,140188,Hethersett Academy,Norwich,NR9 3DB,1052,59.3,0.98
+Norfolk,2021-2022,142059,Hewett Academy,Norwich,NR1 2PL,289,34.6,0.1
+Norfolk,2021-2022,139311,Hobart High School,Norwich,NR14 6JU,642,46.8,-0.22
+Norfolk,2021-2022,139058,Iceni Academy,Thetford,IP26 4PE,736,40.6,-0.53
+Norfolk,2021-2022,134440,Include School Norfolk,Norfolk,NR6 6HE,90,3.6,NP
+Norfolk,2021-2022,140815,Jane Austen College,Norwich,NR3 1DD,1055,49.9,0.23
+Norfolk,2021-2022,121265,"John Grant School, Caister-on-Sea",Great Yarmouth,NR30 5QW,173,NE,SUPP
+Norfolk,2021-2022,148826,King Edward VII Academy,King's Lynn,PE30 2QB,1139,39.3,-0.61
+Norfolk,2021-2022,136202,King's Lynn Academy,King's Lynn,PE30 4QG,906,39.6,-0.53
+Norfolk,2021-2022,145159,Kingsbrook School,Norfolk,IP25 7TJ,13,SUPP,NP
+Norfolk,2021-2022,121224,Langley School,Norfolk,NR14 6BJ,418,44,NP
+Norfolk,2021-2022,146237,Litcham School,King's Lynn,PE32 2NS,770,52.4,0.14
+Norfolk,2021-2022,144018,Long Stratton High School,Norwich,NR15 2XR,636,55.2,0.57
+Norfolk,2021-2022,137541,Lynn Grove Academy,Great Yarmouth,NR31 8AP,1169,49.7,0.13
+Norfolk,2021-2022,142396,Marshland High School,Wisbech,PE14 7HA,835,47.2,0.4
+Norfolk,2021-2022,138918,The Nicholas Hamond Academy,Swaffham,PE37 7DZ,652,41.9,-0.14
+Norfolk,2021-2022,147505,North Walsham High School,North Walsham,NR28 9HZ,562,51.1,0.1
+Norfolk,2021-2022,141268,Northgate High School,Dereham,NR19 2EU,1115,44.9,-0.02
+Norfolk,2021-2022,121241,Norwich High School for Girls,NA,NR2 2HU,595,24.3,NP
+Norfolk,2021-2022,121242,Norwich School,Norwich,NR1 4DD,1144,12.9,NP
+Norfolk,2021-2022,129511,Norwich Steiner School,Norwich,NR1 2HW,92,NE,NP
+Norfolk,2021-2022,137913,"Notre Dame High School, Norwich",Norwich,NR1 3PB,1528,61,0.73
+Norfolk,2021-2022,138779,Novaturient School,Great Yarmouth,NR30 1EA,18,NE,NP
+Norfolk,2021-2022,146144,Old Buckenham High School,Attleborough,NR17 1RL,500,47.5,0.01
+Norfolk,2021-2022,134455,OneSchool Global UK - Swaffham Campus,Swaffham,PE37 7XD,132,57.9,NP
+Norfolk,2021-2022,135650,The Open Academy,Norwich,NR7 9DL,588,42,-0.28
+Norfolk,2021-2022,136187,Ormiston Venture Academy,Gorleston,NR31 7JJ,907,50,0.45
+Norfolk,2021-2022,136186,Ormiston Victory Academy,Norwich,NR5 0PX,1266,46.4,0.02
+Norfolk,2021-2022,121262,"The Parkside School, Norwich",Norwich,NR2 3JA,176,NE,NE
+Norfolk,2021-2022,135250,Red Balloon - Norwich,Norwich,NR2 3DF,27,26.9,NP
+Norfolk,2021-2022,138829,Reepham High School and College,Norwich,NR10 4JT,1069,46.1,-0.19
+Norfolk,2021-2022,121252,St Andrew's School,Cromer,NR11 8QA,43,SUPP,NP
+Norfolk,2021-2022,140557,St Clement's High School,King's Lynn,PE34 4LZ,664,46.6,-0.09
+Norfolk,2021-2022,142058,Sewell Park Academy,Norwich,NR3 4BX,651,40,-0.22
+Norfolk,2021-2022,121246,Sheridan House School,Thetford,IP26 5LQ,68,4,NP
+Norfolk,2021-2022,137621,Sheringham High School,Sheringham,NR26 8ND,702,48.5,0.01
+Norfolk,2021-2022,121258,Sheringham Woodfields School,Sheringham,NR26 8ND,145,NE,NE
+Norfolk,2021-2022,121254,Sidestrand Hall School,Cromer,NR27 0NH,191,NE,NE
+Norfolk,2021-2022,143520,Smithdon High School,Hunstanton,PE36 5HY,609,41.1,-0.35
+Norfolk,2021-2022,136515,Springwood High School,King's Lynn,PE30 4AW,1890,47,-0.12
+Norfolk,2021-2022,144359,Sprowston Community Academy,Norwich,NR7 8NE,1519,43.5,-0.4
+Norfolk,2021-2022,141395,Stalham High School,Norwich,NR12 9DG,444,44.4,-0.89
+Norfolk,2021-2022,139487,Taverham High School,Norwich,NR8 6HP,1156,48.6,-0.19
+Norfolk,2021-2022,136204,The Thetford Academy,Thetford,IP24 1LH,1161,44.4,0.38
+Norfolk,2021-2022,121245,Thetford Grammar School,NA,IP24 3AF,211,47.4,NP
+Norfolk,2021-2022,143278,Thorpe St Andrew School and Sixth Form,Norwich,NR7 0XS,1909,51.1,0.03
+Norfolk,2021-2022,138880,Turnstone House School,Bungay,NR35 2HP,7,SUPP,NP
+Norfolk,2021-2022,141086,University Technical College Norfolk,Norwich,NR4 6FF,385,41.8,-0.76
+Norfolk,2021-2022,137949,Wayland Academy,Thetford,IP25 6BA,540,49.9,0.56
+Norfolk,2021-2022,138138,Westfield House School,Terrington St Clement,PE34 4EX,42,6,NP
+Norfolk,2021-2022,144769,The Wherry School,Norwich,NR1 2GB,106,16,-1.97
+Norfolk,2021-2022,136481,Wymondham College,Wymondham,NR18 9SZ,1426,58.3,0.47
+Norfolk,2021-2022,137461,Wymondham High Academy,Wymondham,NR18 0QT,1682,54.9,0.53
+Norfolk,2021-2022,NA,NA,NA,NA,50796,47.1,-0.03
+Norfolk,2021-2022,NA,NA,NA,NA,4049086,46.9,NA
+Norfolk,2021-2022,NA,NA,NA,NA,3620352,48.8,-0.03
+Norfolk,2022-2023,138758,Acle Academy,Norwich,NR13 3ER,578,45.0,-0.06
+Norfolk,2022-2023,135066,Acorn Park School,Norwich,NR16 2HU,111,8.3,NP
+Norfolk,2022-2023,145089,Alderman Peel High School,Wells-next-the-Sea,NR23 1RB,582,39.8,-0.44
+Norfolk,2022-2023,121250,All Saints School,Norwich,NR12 0DJ,72,18.1,NP
+Norfolk,2022-2023,146626,Argyll House,NA,NR27 9JN,8,NE,NP
+Norfolk,2022-2023,140534,Attleborough Academy,Attleborough,NR17 2AJ,884,45.9,0.22
+Norfolk,2022-2023,121229,Aurora Eccles School,NA,NR15 2NZ,176,4.3,NP
+Norfolk,2022-2023,121164,Aylsham High School,Norwich,NR11 6AN,1145,52.3,0.31
+Norfolk,2022-2023,148346,Banks House School,Norwich,NR5 9HA,3,SUPP,NP
+Norfolk,2022-2023,148618,The Bridge Easton,Easton,NR9 5EA,NEW,NA,NA
+Norfolk,2022-2023,146063,Broadland High Ormiston Academy,Norwich,NR12 8QN,745,49.0,0.06
+Norfolk,2022-2023,141331,Caister Academy,Great Yarmouth,NR30 5LS,694,42.6,-0.13
+Norfolk,2022-2023,121260,Chapel Green School,Old Buckenham,NR17 1RF,161,NE,NE
+Norfolk,2022-2023,145529,Churchill Park Complex Needs School,King's Lynn,PE30 4RP,219,NE,NE
+Norfolk,2022-2023,135904,City Academy Norwich,Norwich,NR4 7LP,699,34.0,-0.70
+Norfolk,2022-2023,141269,"City of Norwich School, An Ormiston Academy",Norwich,NR4 6PP,1763,50.6,0.28
+Norfolk,2022-2023,121261,The Clare School,Norwich,NR4 7AU,121,NE,SUPP
+Norfolk,2022-2023,140364,Cliff Park Ormiston Academy,Great Yarmouth,NR31 6TA,844,36.8,-0.37
+Norfolk,2022-2023,137431,Cromer Academy,Cromer,NR27 0EX,692,48.4,0.25
+Norfolk,2022-2023,144316,Dereham Neatherd High School,Dereham,NR20 3AX,1189,47.6,0.05
+Norfolk,2022-2023,137092,Diss High School,Diss,IP22 4DH,948,45.4,-0.06
+Norfolk,2022-2023,145196,Downham Market Academy,Downham Market,PE38 9LL,1209,40.5,-0.23
+Norfolk,2022-2023,139099,Eaton Hall Specialist Academy,Norwich,NR4 7BU,52,7.4,-1.46
+Norfolk,2022-2023,139572,Fakenham Academy,Fakenham,NR21 9QT,777,38.2,-0.29
+Norfolk,2022-2023,145501,Flegg High Ormiston Academy,Great Yarmouth,NR29 4QD,785,45.0,-0.40
+Norfolk,2022-2023,145776,Framingham Earl High School,Norwich,NR14 7QP,789,51.4,0.19
+Norfolk,2022-2023,121256,Fred Nicholson School,Dereham,NR19 1JB,173,NE,NE
+Norfolk,2022-2023,135859,Future Education,Norwich,NR5 8EG,38,5.8,NP
+Norfolk,2022-2023,142883,Great Yarmouth Charter Academy,Great Yarmouth,NR30 4LS,894,40.7,-0.07
+Norfolk,2022-2023,121222,Gresham's School,NA,NR25 6EA,927,34.0,NP
+Norfolk,2022-2023,121257,Hall School,Norwich,NR6 7AD,92,SUPP,SUPP
+Norfolk,2022-2023,121264,"Harford Manor School, Norwich",Norwich,NR2 2LN,99,NE,NE
+Norfolk,2022-2023,149197,The Harleston Sancroft Academy (a 3-16 Church of England School),Harleston,IP20 9DD,924,43.7,-0.02
+Norfolk,2022-2023,138039,Hellesdon High School,Norwich,NR6 5SB,1577,40.3,-0.36
+Norfolk,2022-2023,140188,Hethersett Academy,Norwich,NR9 3DB,1108,54.2,0.91
+Norfolk,2022-2023,142059,Hewett Academy,Norwich,NR1 2PL,317,41.8,-0.21
+Norfolk,2022-2023,139311,Hobart High School,Norwich,NR14 6JU,658,49.1,0.21
+Norfolk,2022-2023,139058,Iceni Academy,Thetford,IP26 4PE,781,38.9,-0.38
+Norfolk,2022-2023,134440,Include School Norfolk,Norfolk,NR6 6HE,83,3.6,NP
+Norfolk,2022-2023,140815,Jane Austen College,Norwich,NR3 1DD,1066,48.3,0.23
+Norfolk,2022-2023,121265,"John Grant School, Caister-on-Sea",Great Yarmouth,NR30 5QW,176,NE,NE
+Norfolk,2022-2023,148826,King Edward VII Academy,King's Lynn,PE30 2QB,1194,40.9,-0.29
+Norfolk,2022-2023,136202,King's Lynn Academy,King's Lynn,PE30 4QG,945,36.2,-0.49
+Norfolk,2022-2023,145159,Kingsbrook School,Norfolk,IP25 7TJ,14,SUPP,NP
+Norfolk,2022-2023,121224,Langley School,Norfolk,NR14 6BJ,414,42.0,NP
+Norfolk,2022-2023,146237,Litcham School,King's Lynn,PE32 2NS,764,45.6,-0.08
+Norfolk,2022-2023,144018,Long Stratton High School,Norwich,NR15 2XR,682,46.9,0.26
+Norfolk,2022-2023,137541,Lynn Grove Academy,Great Yarmouth,NR31 8AP,1190,47.7,-0.05
+Norfolk,2022-2023,142396,Marshland High School,Wisbech,PE14 7HA,806,45.2,0.43
+Norfolk,2022-2023,138918,The Nicholas Hamond Academy,Swaffham,PE37 7DZ,668,35.7,-0.50
+Norfolk,2022-2023,147505,North Walsham High School,North Walsham,NR28 9HZ,578,47.7,0.02
+Norfolk,2022-2023,141268,Northgate High School,Dereham,NR19 2EU,1129,42.6,-0.30
+Norfolk,2022-2023,121241,Norwich High School for Girls,NA,NR2 2HU,561,23.0,NP
+Norfolk,2022-2023,121242,Norwich School,Norwich,NR1 4DD,1200,12.0,NP
+Norfolk,2022-2023,129511,Norwich Steiner School,Norwich,NR1 2HW,105,NE,NP
+Norfolk,2022-2023,137913,"Notre Dame High School, Norwich",Norwich,NR1 3PB,1582,57.7,0.69
+Norfolk,2022-2023,138779,Novaturient School,Great Yarmouth,NR30 1EA,14,SUPP,NP
+Norfolk,2022-2023,146144,Old Buckenham High School,Attleborough,NR17 1RL,504,43.3,0.08
+Norfolk,2022-2023,134455,OneSchool Global UK - Swaffham Campus,Swaffham,PE37 7XD,103,68.8,NP
+Norfolk,2022-2023,135650,The Open Academy,Norwich,NR7 9DL,601,35.3,-0.58
+Norfolk,2022-2023,136187,Ormiston Venture Academy,Gorleston,NR31 7JJ,887,43.6,0.09
+Norfolk,2022-2023,136186,Ormiston Victory Academy,Norwich,NR5 0PX,1330,48.0,0.31
+Norfolk,2022-2023,121262,"The Parkside School, Norwich",Norwich,NR2 3JA,179,NE,NE
+Norfolk,2022-2023,135250,Red Balloon - Norwich,Norwich,NR3 2PW,27,SUPP,NP
+Norfolk,2022-2023,138829,Reepham High School and College,Norwich,NR10 4JT,1027,43.0,-0.28
+Norfolk,2022-2023,121252,St Andrew's School,Cromer,NR11 8QA,45,8.3,NP
+Norfolk,2022-2023,140557,St Clement's High School,King's Lynn,PE34 4LZ,668,42.1,0.00
+Norfolk,2022-2023,142058,Sewell Park Academy,Norwich,NR3 4BX,716,37.3,-0.48
+Norfolk,2022-2023,121246,Sheridan House School,Thetford,IP26 5LQ,66,1.0,NP
+Norfolk,2022-2023,137621,Sheringham High School,Sheringham,NR26 8ND,737,44.5,-0.03
+Norfolk,2022-2023,121258,Sheringham Woodfields School,Sheringham,NR26 8ND,144,NE,NE
+Norfolk,2022-2023,121254,Sidestrand Hall School,Cromer,NR27 0NH,194,NE,NE
+Norfolk,2022-2023,143520,Smithdon High School,Hunstanton,PE36 5HY,612,43.1,0.07
+Norfolk,2022-2023,136515,Springwood High School,King's Lynn,PE30 4AW,1880,44.1,-0.06
+Norfolk,2022-2023,144359,Sprowston Community Academy,Norwich,NR7 8NE,1579,41.8,-0.32
+Norfolk,2022-2023,141395,Stalham High School,Norwich,NR12 9DG,458,42.9,-0.48
+Norfolk,2022-2023,139487,Taverham High School,Norwich,NR8 6HP,1204,49.8,0.09
+Norfolk,2022-2023,136204,The Thetford Academy,Thetford,IP24 1LH,1258,42.0,0.31
+Norfolk,2022-2023,121245,Thetford Grammar School,NA,IP24 3AF,208,49.2,NP
+Norfolk,2022-2023,143278,Thorpe St Andrew School and Sixth Form,Norwich,NR7 0XS,1839,52.4,0.26
+Norfolk,2022-2023,138880,Turnstone House School,Bungay,NR35 2HP,9,SUPP,NP
+Norfolk,2022-2023,141086,University Technical College Norfolk,Norwich,NR4 6FF,414,47.5,0.00
+Norfolk,2022-2023,137949,Wayland Academy,Thetford,IP25 6BA,576,44.7,0.28
+Norfolk,2022-2023,138138,Westfield House School,Terrington St Clement,PE34 4EX,42,7.2,NP
+Norfolk,2022-2023,144769,The Wherry School,Norwich,NR1 2GB,110,14.9,-1.70
+Norfolk,2022-2023,136481,Wymondham College,Wymondham,NR18 9SZ,1424,53.9,0.34
+Norfolk,2022-2023,137461,Wymondham High Academy,Wymondham,NR18 0QT,1641,52.3,0.46
+Norfolk,2022-2023,NA,NA,NA,NA,52386,44.7,-0.01
+Norfolk,2022-2023,NA,NA,NA,NA,4129401,44.6,NA
+Norfolk,2023-2024,138758,Acle Academy,Norwich,NR13 3ER,619,44.2,-0.08
+Norfolk,2023-2024,135066,Acorn Park School,Norwich,NR16 2HU,128,19.5,NP
+Norfolk,2023-2024,145089,Alderman Peel High School,Wells-next-the-Sea,NR23 1RB,596,42,-0.31
+Norfolk,2023-2024,121250,All Saints School,Norwich,NR12 0DJ,73,18.4,NP
+Norfolk,2023-2024,140534,Attleborough Academy,Attleborough,NR17 2AJ,932,46.2,0.27
+Norfolk,2023-2024,121229,Aurora Eccles School,Norwich,NR16 2NZ,202,3.8,NP
+Norfolk,2023-2024,121164,Aylsham High School,Norwich,NR11 6AN,1118,49,0.21
+Norfolk,2023-2024,148346,Banks House School,Norwich,NR5 9HA,5,SUPP,NP
+Norfolk,2023-2024,146063,Broadland High Ormiston Academy,Norwich,NR12 8QN,761,51.9,0.27
+Norfolk,2023-2024,148572,Bure Park Specialist Academy,Great Yarmouth,NR30 4AE,64,SUPP,SUPP
+Norfolk,2023-2024,141331,Caister Academy,Great Yarmouth,NR30 5LS,679,47.3,0.3
+Norfolk,2023-2024,121260,Chapel Green School,Old Buckenham,NR17 1RF,174,NE,NE
+Norfolk,2023-2024,145529,Churchill Park Complex Needs School,King's Lynn,PE30 4RP,230,NE,NE
+Norfolk,2023-2024,135904,City Academy Norwich,Norwich,NR4 7LP,699,32.2,-0.75
+Norfolk,2023-2024,141269,"City of Norwich School, An Ormiston Academy",Norwich,NR4 6PP,1735,48.6,-0.09
+Norfolk,2023-2024,121261,The Clare School,Norwich,NR4 7AU,118,NE,SUPP
+Norfolk,2023-2024,140364,Cliff Park Ormiston Academy,Great Yarmouth,NR31 6TA,832,34.5,-0.7
+Norfolk,2023-2024,149693,Community-Ed Academy,Great Yarmouth,NR31 6NX,13,SUPP,NP
+Norfolk,2023-2024,149866,Compass Community School Eld Park,Thetford,IP24 1EF,9,SUPP,NP
+Norfolk,2023-2024,137431,Cromer Academy,Cromer,NR27 0EX,667,47,0.26
+Norfolk,2023-2024,144316,Dereham Neatherd High School,Dereham,NR20 3AX,1162,42.4,-0.42
+Norfolk,2023-2024,137092,Diss High School,Diss,IP22 4DH,941,44.3,-0.08
+Norfolk,2023-2024,145196,Downham Market Academy,Downham Market,PE38 9LL,1291,43.3,-0.06
+Norfolk,2023-2024,148859,Duke of Lancaster School,Fakenham,NR21 9DQ,97,7.5,-3.1
+Norfolk,2023-2024,139099,Eaton Hall Specialist Academy,Norwich,NR4 7BU,53,SUPP,SUPP
+Norfolk,2023-2024,139572,Fakenham Academy,Fakenham,NR21 9QT,767,38.4,-0.12
+Norfolk,2023-2024,150265,Fen Rivers Academy,King's Lynn,PE30 2HU,NEW,NA,NA
+Norfolk,2023-2024,145501,Flegg High Ormiston Academy,Great Yarmouth,NR29 4QD,764,39.6,-0.56
+Norfolk,2023-2024,145776,Framingham Earl High School,Norwich,NR14 7QP,798,51.6,0.27
+Norfolk,2023-2024,121256,Fred Nicholson School,Dereham,NR19 1JB,191,NE,NE
+Norfolk,2023-2024,135859,Future Education,Norwich,NR5 8EG,43,1.2,NP
+Norfolk,2023-2024,142883,Great Yarmouth Charter Academy,Great Yarmouth,NR30 4LS,941,41.7,-0.01
+Norfolk,2023-2024,121222,Gresham's School,NA,NR25 6EA,909,33.3,NP
+Norfolk,2023-2024,121257,Hall School,Norwich,NR6 7AD,92,SUPP,SUPP
+Norfolk,2023-2024,121264,"Harford Manor School, Norwich",Norwich,NR2 2LN,100,NE,NE
+Norfolk,2023-2024,149197,The Harleston Sancroft Academy (a 3-16 Church of England School),Harleston,IP20 9DD,874,47.3,0.04
+Norfolk,2023-2024,138039,Hellesdon High School,Norwich,NR6 5SB,1581,39.5,-0.49
+Norfolk,2023-2024,140188,Hethersett Academy,Norwich,NR9 3DB,1174,58.2,1.13
+Norfolk,2023-2024,142059,Hewett Academy,Norwich,NR1 2PL,422,46.8,0.56
+Norfolk,2023-2024,139311,Hobart High School,Norwich,NR14 6JU,674,46.1,0.19
+Norfolk,2023-2024,139058,Iceni Secondary Academy,Thetford,IP26 4PE,748,34.7,-0.73
+Norfolk,2023-2024,134440,Include School Norfolk,Norfolk,NR6 6HE,77,3.6,NP
+Norfolk,2023-2024,140815,Jane Austen College,Norwich,NR3 1DD,1062,49,0.26
+Norfolk,2023-2024,121265,"John Grant School, Caister-on-Sea",Great Yarmouth,NR30 5QW,184,NE,NE
+Norfolk,2023-2024,148826,King Edward VII Academy,King's Lynn,PE30 2QB,1227,39.5,-0.35
+Norfolk,2023-2024,136202,King's Lynn Academy,King's Lynn,PE30 4QG,961,38.9,-0.64
+Norfolk,2023-2024,145159,Kingsbrook School,Norfolk,IP25 7TJ,14,SUPP,NP
+Norfolk,2023-2024,121224,Langley School,Norfolk,NR14 6BJ,427,47.5,NP
+Norfolk,2023-2024,149909,The Lighthouse,Norwich,NR9 5ES,9,SUPP,NP
+Norfolk,2023-2024,146237,Litcham School,King's Lynn,PE32 2NS,761,43.2,-0.29
+Norfolk,2023-2024,144018,Long Stratton High School,Norwich,NR15 2XR,694,50.2,0.54
+Norfolk,2023-2024,137541,Lynn Grove Academy,Great Yarmouth,NR31 8AP,1155,45.9,0.17
+Norfolk,2023-2024,142396,Marshland High School,Wisbech,PE14 7HA,824,41.8,0.3
+Norfolk,2023-2024,138918,The Nicholas Hamond Academy,Swaffham,PE37 7DZ,687,35.5,-0.55
+Norfolk,2023-2024,147505,North Walsham High School,North Walsham,NR28 9HZ,617,48.4,0.14
+Norfolk,2023-2024,141268,Northgate High School,Dereham,NR19 2EU,1160,38.9,-0.32
+Norfolk,2023-2024,121241,Norwich High School for Girls,NA,NR2 2HU,585,36.4,NP
+Norfolk,2023-2024,121242,Norwich School,Norwich,NR1 4DD,1194,13.2,NP
+Norfolk,2023-2024,129511,Norwich Steiner School,Norwich,NR1 2HW,96,NE,NP
+Norfolk,2023-2024,137913,"Notre Dame High School, Norwich",Norwich,NR1 3PB,1597,57.5,0.6
+Norfolk,2023-2024,138779,Novaturient School,Great Yarmouth,NR30 1EA,19,SUPP,NP
+Norfolk,2023-2024,146144,Old Buckenham High School,Attleborough,NR17 1RL,492,44.3,0
+Norfolk,2023-2024,134455,OneSchool Global UK - Swaffham Campus,Swaffham,PE37 7XD,97,59,NP
+Norfolk,2023-2024,135650,The Open Academy,Norwich,NR7 9DL,578,34.9,-0.46
+Norfolk,2023-2024,136187,Ormiston Venture Academy,Gorleston,NR31 7JJ,887,47.6,0.51
+Norfolk,2023-2024,136186,Ormiston Victory Academy,Norwich,NR5 0PX,1414,44.5,0.12
+Norfolk,2023-2024,121262,"The Parkside School, Norwich",Norwich,NR2 3JA,181,NE,NE
+Norfolk,2023-2024,135250,Red Balloon - Norwich,Norwich,NR3 2PW,33,16,NP
+Norfolk,2023-2024,138829,Reepham High School and College,Norwich,NR10 4JT,1060,45,-0.06
+Norfolk,2023-2024,121252,St Andrew's School,Cromer,NR11 8QA,44,SUPP,NP
+Norfolk,2023-2024,140557,St Clement's High School,King's Lynn,PE34 4LZ,701,41.2,-0.06
+Norfolk,2023-2024,142058,Sewell Park Academy,Norwich,NR3 4BX,778,38,-0.43
+Norfolk,2023-2024,121246,Sheridan House School,Thetford,IP26 5LQ,55,4.7,NP
+Norfolk,2023-2024,137621,Sheringham High School,Sheringham,NR26 8ND,703,44.2,-0.19
+Norfolk,2023-2024,121258,Sheringham Woodfields School,Sheringham,NR26 8ND,156,NE,NE
+Norfolk,2023-2024,121254,Sidestrand Hall School,Cromer,NR27 0NH,192,NE,NE
+Norfolk,2023-2024,143520,Smithdon High School,Hunstanton,PE36 5HY,581,39.9,-0.41
+Norfolk,2023-2024,136515,Springwood High School,King's Lynn,PE30 4AW,1892,46.7,-0.05
+Norfolk,2023-2024,144359,Sprowston Community Academy,Norwich,NR7 8NE,1655,41.7,-0.39
+Norfolk,2023-2024,141395,Stalham High School,Norwich,NR12 9DG,482,43.7,-0.21
+Norfolk,2023-2024,139487,Taverham High School,Norwich,NR8 6HP,1256,47.9,0.05
+Norfolk,2023-2024,136204,The Thetford Academy,Thetford,IP24 1LH,1305,38.9,0.04
+Norfolk,2023-2024,121245,Thetford Grammar School,NA,IP24 3AF,201,35.4,NP
+Norfolk,2023-2024,143278,Thorpe St Andrew School and Sixth Form,Norwich,NR7 0XS,1804,49.4,0.14
+Norfolk,2023-2024,138880,Turnstone House School,Bungay,NR35 2HP,8,SUPP,NP
+Norfolk,2023-2024,141086,University Technical College Norfolk,Norwich,NR4 6FF,434,47.1,-0.04
+Norfolk,2023-2024,137949,Wayland Academy,Thetford,IP25 6BA,569,45.3,0.61
+Norfolk,2023-2024,138138,Westfield House School,Terrington St Clement,PE34 4EX,42,8,NP
+Norfolk,2023-2024,144769,The Wherry School,Norwich,NR1 2GB,117,42.7,0.45
+Norfolk,2023-2024,136481,Wymondham College,Wymondham,NR18 9SZ,1434,55.5,0.36
+Norfolk,2023-2024,137461,Wymondham High Academy,Wymondham,NR18 0QT,1602,54.4,0.37
+Norfolk,2023-2024,NA,NA,NA,NA,53196,44.2,-0.04
+Norfolk,2023-2024,NA,NA,NA,NA,4175986,44.2,NA
+Norfolk,2024-2025,138758,Acle Academy,Norwich,NR13 3ER,685,46.9,NA
+Norfolk,2024-2025,135066,Acorn Park School,Norwich,NR16 2HU,151,18.9,NA
+Norfolk,2024-2025,145089,Alderman Peel High School,Wells-next-the-Sea,NR23 1RB,604,45.4,NA
+Norfolk,2024-2025,121250,All Saints School,Norwich,NR12 0DJ,74,21.1,NA
+Norfolk,2024-2025,140534,Attleborough Academy,Attleborough,NR17 2AJ,920,41.4,NA
+Norfolk,2024-2025,121229,Aurora Eccles School,Norwich,NR16 2NZ,211,6.5,NA
+Norfolk,2024-2025,121164,Aylsham High School,Norwich,NR11 6AN,1108,45,NA
+Norfolk,2024-2025,148346,Banks House School,Norwich,NR5 9HA,8,SUPP,NA
+Norfolk,2024-2025,146063,Broadland High Ormiston Academy,Norwich,NR12 8QN,757,46.8,NA
+Norfolk,2024-2025,148572,Bure Park Specialist Academy,Great Yarmouth,NR30 4AE,80,SUPP,NA
+Norfolk,2024-2025,141331,Caister Academy,Great Yarmouth,NR30 5LS,635,49.4,NA
+Norfolk,2024-2025,121260,Chapel Green School,Old Buckenham,NR17 1RF,179,NE,NA
+Norfolk,2024-2025,145529,Churchill Park Complex Needs School,King's Lynn,PE30 4RP,229,NE,NA
+Norfolk,2024-2025,135904,City Academy Norwich,Norwich,NR4 7LP,682,35.2,NA
+Norfolk,2024-2025,141269,"City of Norwich School, An Ormiston Academy",Norwich,NR4 6PP,1708,50.4,NA
+Norfolk,2024-2025,121261,The Clare School,Norwich,NR4 7AU,128,NE,NA
+Norfolk,2024-2025,140364,Cliff Park Ormiston Academy,Great Yarmouth,NR31 6TA,808,35.9,NA
+Norfolk,2024-2025,149693,Community-Ed Academy,Great Yarmouth,NR31 6NX,22,SUPP,NA
+Norfolk,2024-2025,149866,Compass Community School Eld Park,Thetford,IP24 1EF,10,SUPP,NA
+Norfolk,2024-2025,137431,Cromer Academy,Cromer,NR27 0EX,650,48.1,NA
+Norfolk,2024-2025,144316,Dereham Neatherd High School,Dereham,NR20 3AX,1139,47.4,NA
+Norfolk,2024-2025,137092,Diss High School,Diss,IP22 4DH,918,46.6,NA
+Norfolk,2024-2025,145196,Downham Market Academy,Downham Market,PE38 9LL,1333,43.8,NA
+Norfolk,2024-2025,148859,Duke of Lancaster School,Fakenham,NR21 9DQ,100,7.1,NA
+Norfolk,2024-2025,139099,Eaton Hall Specialist Academy,Norwich,NR4 7BU,56,SUPP,NA
+Norfolk,2024-2025,139572,Fakenham Academy,Fakenham,NR21 9QT,743,40.9,NA
+Norfolk,2024-2025,150265,Fen Rivers Academy,King's Lynn,PE30 2HU,82,9.5,NA
+Norfolk,2024-2025,145501,Flegg High Ormiston Academy,Great Yarmouth,NR29 4QD,685,42,NA
+Norfolk,2024-2025,145776,Framingham Earl High School,Norwich,NR14 7QP,802,50.6,NA
+Norfolk,2024-2025,121256,Fred Nicholson School,Dereham,NR19 1JB,197,NE,NA
+Norfolk,2024-2025,135859,Future Education,Norwich,NR5 8EG,40,0.8,NA
+Norfolk,2024-2025,142883,Great Yarmouth Charter Academy,Great Yarmouth,NR30 4LS,895,38.6,NA
+Norfolk,2024-2025,121222,Gresham's School,NA,NR25 6EA,894,41.6,NA
+Norfolk,2024-2025,121257,Hall School,Norwich,NR6 7AD,99,SUPP,NA
+Norfolk,2024-2025,121264,"Harford Manor School, Norwich",Norwich,NR2 2LN,106,NE,NA
+Norfolk,2024-2025,149197,The Harleston Sancroft Academy (a 3-16 Church of England School),Harleston,IP20 9DD,837,42.7,NA
+Norfolk,2024-2025,138039,Hellesdon High School,Norwich,NR6 5SB,1523,40.3,NA
+Norfolk,2024-2025,140188,Hethersett Academy,Norwich,NR9 3DB,1209,59,NA
+Norfolk,2024-2025,142059,Hewett Academy,Norwich,NR1 2PL,488,46.5,NA
+Norfolk,2024-2025,139311,Hobart High School,Norwich,NR14 6JU,697,46.1,NA
+Norfolk,2024-2025,139058,Iceni Secondary Academy,Thetford,IP26 4PE,582,39,NA
+Norfolk,2024-2025,134440,Include School Norfolk,Norfolk,NR6 6HE,96,2.8,NA
+Norfolk,2024-2025,140815,Jane Austen College,Norwich,NR3 1DD,1101,53.7,NA
+Norfolk,2024-2025,121265,"John Grant School, Caister-on-Sea",Great Yarmouth,NR30 5QW,195,NE,NA
+Norfolk,2024-2025,148826,King Edward VII Academy,King's Lynn,PE30 2QB,1181,44.4,NA
+Norfolk,2024-2025,136202,King's Lynn Academy,King's Lynn,PE30 4QG,952,39.1,NA
+Norfolk,2024-2025,145159,Kingsbrook School,Norfolk,IP25 7TJ,15,NE,NA
+Norfolk,2024-2025,121224,Langley School,Norfolk,NR14 6BJ,415,38.2,NA
+Norfolk,2024-2025,149909,The Lighthouse,Norwich,NR9 5ES,10,SUPP,NA
+Norfolk,2024-2025,146237,Litcham School,King's Lynn,PE32 2NS,744,41.4,NA
+Norfolk,2024-2025,144018,Long Stratton High School,Norwich,NR15 2XR,715,50.8,NA
+Norfolk,2024-2025,137541,Lynn Grove Academy,Great Yarmouth,NR31 8AP,1109,44.2,NA
+Norfolk,2024-2025,142396,Marshland High School,Wisbech,PE14 7HA,808,45.5,NA
+Norfolk,2024-2025,138918,The Nicholas Hamond Academy,Swaffham,PE37 7DZ,683,38.4,NA
+Norfolk,2024-2025,147505,North Walsham High School,North Walsham,NR28 9HZ,619,45.8,NA
+Norfolk,2024-2025,141268,Northgate High School,Dereham,NR19 2EU,1187,41,NA
+Norfolk,2024-2025,121241,Norwich High School for Girls GDST,NA,NR2 2HU,563,36.7,NA
+Norfolk,2024-2025,121242,Norwich School,Norwich,NR1 4DD,1170,12.1,NA
+Norfolk,2024-2025,129511,Norwich Steiner School,Norwich,NR1 2HW,95,NE,NA
+Norfolk,2024-2025,137913,"Notre Dame High School, Norwich",Norwich,NR1 3PB,1572,61.3,NA
+Norfolk,2024-2025,138779,Novaturient School,Great Yarmouth,NR30 1EA,21,NE,NA
+Norfolk,2024-2025,146144,Old Buckenham High School,Attleborough,NR17 1RL,497,37.8,NA
+Norfolk,2024-2025,134455,OneSchool Global UK - Swaffham Campus,Swaffham,PE37 7XD,84,50.1,NA
+Norfolk,2024-2025,135650,The Open Academy,Norwich,NR7 9DL,560,36.7,NA
+Norfolk,2024-2025,136187,Ormiston Venture Academy,Gorleston,NR31 7JJ,902,47.3,NA
+Norfolk,2024-2025,136186,Ormiston Victory Academy,Norwich,NR5 0PX,1477,45.3,NA
+Norfolk,2024-2025,121262,"The Parkside School, Norwich",Norwich,NR2 3JA,189,NE,NA
+Norfolk,2024-2025,135250,Red Balloon - Norwich,Norwich,NR3 2PW,37,16.5,NA
+Norfolk,2024-2025,150112,Red Balloon Educational Trust-Norfolk,Norwich,NR2 3DF,20,SUPP,NA
+Norfolk,2024-2025,138829,Reepham High School and College,Norwich,NR10 4JT,1015,45.5,NA
+Norfolk,2024-2025,121252,St Andrew's School,Cromer,NR11 8QA,53,5.4,NA
+Norfolk,2024-2025,140557,St Clement's High School,King's Lynn,PE34 4LZ,709,45.3,NA
+Norfolk,2024-2025,142058,Sewell Park Academy,Norwich,NR3 4BX,789,39.1,NA
+Norfolk,2024-2025,121246,Sheridan House School,Thetford,IP26 5LQ,66,5.6,NA
+Norfolk,2024-2025,137621,Sheringham High School,Sheringham,NR26 8ND,688,47.1,NA
+Norfolk,2024-2025,121258,Sheringham Woodfields School,Sheringham,NR26 8ND,158,NE,NA
+Norfolk,2024-2025,121254,Sidestrand Hall School,Cromer,NR27 0NH,193,NE,NA
+Norfolk,2024-2025,143520,Smithdon High School,Hunstanton,PE36 5HY,564,40.3,NA
+Norfolk,2024-2025,136515,Springwood High School,King's Lynn,PE30 4AW,1957,46.9,NA
+Norfolk,2024-2025,144359,Sprowston Community Academy,Norwich,NR7 8NE,1739,45,NA
+Norfolk,2024-2025,141395,Stalham High School,Norwich,NR12 9DG,484,39.5,NA
+Norfolk,2024-2025,139487,Taverham High School,Norwich,NR8 6HP,1241,49,NA
+Norfolk,2024-2025,136204,The Thetford Academy,Thetford,IP24 1LH,1361,42.4,NA
+Norfolk,2024-2025,121245,Thetford Grammar School,NA,IP24 3AF,202,35.4,NA
+Norfolk,2024-2025,143278,Thorpe St Andrew School and Sixth Form,Norwich,NR7 0XS,1834,49.2,NA
+Norfolk,2024-2025,141086,University Technical College Norfolk,Norwich,NR4 6FF,421,49.8,NA
+Norfolk,2024-2025,137949,Wayland Academy,Thetford,IP25 6BA,548,52,NA
+Norfolk,2024-2025,138138,Westfield House School,Terrington St Clement,PE34 4EX,59,7.7,NA
+Norfolk,2024-2025,144769,The Wherry School,Norwich,NR1 2GB,130,26.1,NA
+Norfolk,2024-2025,136481,Wymondham College,Wymondham,NR18 9SZ,1441,56.4,NA
+Norfolk,2024-2025,137461,Wymondham High Academy,Wymondham,NR18 0QT,1639,52.6,NA
+Norfolk,2024-2025,NA,NA,NA,NA,53227,45.2,NA
+Norfolk,2024-2025,NA,NA,NA,NA,4183407,43.8,NA
+Norfolk,2024-2025,NA,NA,NA,NA,3736998,46.1,NA
+Suffolk,2021-2022,130854,Acorn Cottage The Lodge,Ipswich,IP7 6NY,10,NE,NP
+Suffolk,2021-2022,141236,Alde Valley Academy,Leiston,IP16 4BG,546,44.9,-0.42
+Suffolk,2021-2022,137459,The Ashley School,Lowestoft,NR32 4EU,150,1.1,-1.73
+Suffolk,2021-2022,142759,Benjamin Britten Academy of Music and Mathematics,Lowestoft,NR32 4PZ,1216,48.7,0.21
+Suffolk,2021-2022,124879,Bramfield House School,Halesworth,IP19 9AB,94,9.2,NP
+Suffolk,2021-2022,138250,Breckland School,Brandon,IP27 0PE,549,44.6,-0.07
+Suffolk,2021-2022,147162,The Bridge School,Ipswich,IP8 3ND,160,NE,NE
+Suffolk,2021-2022,124893,Brookes UK,Bury St Edmunds,IP28 6QJ,119,5.3,NP
+Suffolk,2021-2022,136998,Bungay High School,Bungay,NR35 1RW,947,47.1,0.14
+Suffolk,2021-2022,136990,Bury St Edmunds County High School,Bury St Edmunds,IP32 6RF,810,49.9,-0.2
+Suffolk,2021-2022,138162,Castle Manor Academy,Haverhill,CB9 9JE,712,41.6,-0.1
+Suffolk,2021-2022,124890,Centre Academy East Anglia,Ipswich,IP7 7QR,61,26.3,NP
+Suffolk,2021-2022,138373,Chantry Academy,Ipswich,IP2 9LR,885,37.4,-0.77
+Suffolk,2021-2022,139732,Churchill Special Free School,Haverhill,CB9 0LB,68,31.5,0.49
+Suffolk,2021-2022,144214,Claydon High School,Ipswich,IP6 0EG,770,50,-0.05
+Suffolk,2021-2022,136827,Copleston High School,Ipswich,IP4 5HD,1839,53.7,0.43
+Suffolk,2021-2022,124886,Culford School,Suffolk,IP4 4SN,834,29.9,NP
+Suffolk,2021-2022,136416,Debenham High School,Stowmarket,IP14 6BL,677,55.9,0.59
+Suffolk,2021-2022,137218,East Bergholt High School,Colchester,CO7 6RJ,919,48.2,-0.29
+Suffolk,2021-2022,137134,East Point Academy,Lowestoft,NR33 0UQ,843,43,-0.09
+Suffolk,2021-2022,144765,The Everitt Academy,Lowestoft,NR33 8AX,44,1.1,SUPP
+Suffolk,2021-2022,136834,Farlingaye High School,Woodbridge,IP12 4JX,1929,50.8,0.15
+Suffolk,2021-2022,124899,Felixstowe International College,Felixstowe,IP11 7NA,30,7.3,NP
+Suffolk,2021-2022,137321,Felixstowe School,Felixstowe,IP11 9QR,1228,44.5,-0.32
+Suffolk,2021-2022,124892,Finborough School,Stowmarket,IP14 3EF,594,38.8,NP
+Suffolk,2021-2022,124884,Framlingham College,Woodbridge,IP13 9EY,623,43.8,NP
+Suffolk,2021-2022,130855,Gable End,Hitcham,IP7 7NL,10,8,NP
+Suffolk,2021-2022,136918,Hadleigh High School,Ipswich,IP7 5HU,758,47.8,-0.38
+Suffolk,2021-2022,136271,Hartismere School,Eye,IP23 7BL,1034,56.8,0.41
+Suffolk,2021-2022,124903,Hillside Special School,Sudbury,CO10 1NN,83,SUPP,SUPP
+Suffolk,2021-2022,137208,Holbrook Academy,Ipswich,IP9 2QX,575,44.4,-0.35
+Suffolk,2021-2022,136453,Ipswich Academy,Ipswich,IP3 0SP,951,44.1,0.05
+Suffolk,2021-2022,124888,Ipswich High School,NA,IP9 1AZ,465,46.6,NP
+Suffolk,2021-2022,124881,Ipswich School,Ipswich,IP1 3SG,1120,37.2,NP
+Suffolk,2021-2022,136969,Kesgrave High School,Ipswich,IP5 2PB,1884,52.8,0.32
+Suffolk,2021-2022,124856,King Edward VI Church of England Voluntary Controlled Upper School,Bury St Edmunds,IP33 3BH,1193,49.7,0.21
+Suffolk,2021-2022,135689,The Meadows Montessori School,Ipswich,IP1 6AR,69,SUPP,NP
+Suffolk,2021-2022,139867,Mildenhall College Academy,Mildenhall,IP28 7JX,1264,42.1,-0.3
+Suffolk,2021-2022,148425,Ness Point School,NA,NR32 1NL,11,SUPP,NP
+Suffolk,2021-2022,146332,New Skill Centre,Ipswich,IP3 9QR,21,14.5,NP
+Suffolk,2021-2022,140669,Newmarket Academy,Newmarket,CB8 0EB,799,43.5,-0.12
+Suffolk,2021-2022,124840,Northgate High School,Ipswich,IP4 3DL,1778,50.7,0
+Suffolk,2021-2022,127003,On Track Education Centre (Mildenhall),Mildenhall,IP28 7RD,26,7,NP
+Suffolk,2021-2022,134480,OneSchool Global UK Colchester Campus,Colchester,CO6 4RW,155,60.7,NP
+Suffolk,2021-2022,139403,Ormiston Denes Academy,Lowestoft,NR32 4AH,769,43.3,0.15
+Suffolk,2021-2022,137674,Ormiston Endeavour Academy,Ipswich,IP1 6SG,499,42.7,0.02
+Suffolk,2021-2022,138506,Ormiston Sudbury Academy,Sudbury,CO10 1NW,667,40.1,-0.48
+Suffolk,2021-2022,146909,Pakefield High School,Lowestoft,NR33 7AQ,691,40.1,-0.66
+Suffolk,2021-2022,137433,Priory School,Bury St Edmunds,IP32 7BH,199,0,-1.89
+Suffolk,2021-2022,146418,Riverwalk School,Bury St. Edmunds,IP33 2PD,201,NE,SUPP
+Suffolk,2021-2022,124889,Royal Hospital School,Ipswich,IP9 2RX,725,58.8,NP
+Suffolk,2021-2022,143911,The Ryes College,Sudbury,CO10 5NA,14,4.3,NP
+Suffolk,2021-2022,137849,St Alban's Catholic High School,Ipswich,IP4 3NJ,962,51.1,-0.2
+Suffolk,2021-2022,124861,St Benedict's Catholic School,Bury St Edmunds,IP32 6RH,949,52.3,0.43
+Suffolk,2021-2022,124868,Saint Felix School,Southwold,IP18 6SD,297,56.1,NP
+Suffolk,2021-2022,124883,St Joseph's College,Ipswich,IP2 9DR,575,50.6,NP
+Suffolk,2021-2022,136322,Samuel Ward Academy,Haverhill,CB9 0LD,1221,49.2,-0.02
+Suffolk,2021-2022,138274,Set Beccles School,Beccles,NR34 7BQ,270,38.9,-0.38
+Suffolk,2021-2022,140047,Set Ixworth School,Ixworth,IP31 2HS,436,42.5,-0.02
+Suffolk,2021-2022,138273,Set Saxmundham School,Saxmundham,IP17 1DZ,258,36.9,-0.78
+Suffolk,2021-2022,147849,Sir Bobby Robson School,Ipswich,IP3 9FA,58,NE,SUPP
+Suffolk,2021-2022,137055,Sir John Leman High School,Beccles,NR34 9PG,1433,48.8,0.05
+Suffolk,2021-2022,149108,Sir Peter Hall School,Bury St Edmunds,NA,NEW,NA,NA
+Suffolk,2021-2022,124865,Stoke College,Sudbury,CO10 8JE,136,29.4,NP
+Suffolk,2021-2022,140032,Stoke High School - Ormiston Academy,Ipswich,IP2 8PL,699,38.2,-0.32
+Suffolk,2021-2022,141407,Stone Lodge Academy,Ipswich,IP2 9HW,168,0.4,-1.82
+Suffolk,2021-2022,136757,Stour Valley Community School,Sudbury,CO10 8PJ,582,52.2,-0.21
+Suffolk,2021-2022,145055,Stowmarket High School,Stowmarket,IP14 1QR,823,44.4,-0.25
+Suffolk,2021-2022,143362,Stowupland High School,Stowmarket,IP14 4BQ,1013,46.3,-0.09
+Suffolk,2021-2022,137901,Stradbroke High School,Eye,IP21 5JN,339,55,0.36
+Suffolk,2021-2022,124870,Summerhill School,Leiston,IP16 4HY,53,18.2,NP
+Suffolk,2021-2022,149151,Sunrise Academy,Lowestoft,NR33 8AX,NEW,NA,NA
+Suffolk,2021-2022,140969,Sybil Andrews Academy,Bury St. Edmunds,IP32 7QB,675,54.4,0.27
+Suffolk,2021-2022,141639,Thomas Gainsborough School,Sudbury,CO10 0NH,1582,49.1,-0.07
+Suffolk,2021-2022,136782,Thomas Mills High School,Woodbridge,IP13 9HE,1157,49.7,-0.02
+Suffolk,2021-2022,137838,Thomas Wolsey Ormiston Academy,Ipswich,IP1 6SG,101,NE,SUPP
+Suffolk,2021-2022,124802,Thurston Community College,Bury St Edmunds,IP31 3PB,1578,48,-0.14
+Suffolk,2021-2022,146431,Warren School,Lowestoft,NR33 8HT,117,NE,NE
+Suffolk,2021-2022,139288,Westbourne Academy,Ipswich,IP1 5JN,1021,45.3,-0.39
+Suffolk,2021-2022,148058,Wetheringsett Manor School,Suffolk,IP14 5QX,29,11,NP
+Suffolk,2021-2022,149072,Woodbridge Road Academy,Ipswich,NA,NEW,NA,NA
+Suffolk,2021-2022,124887,Woodbridge School,Woodbridge,IP12 4JH,725,39.6,NP
+Suffolk,2021-2022,NA,NA,NA,NA,43106,46.7,-0.08
+Suffolk,2021-2022,NA,NA,NA,NA,4049086,46.9,NA
+Suffolk,2021-2022,NA,NA,NA,NA,3620352,48.8,-0.03
+Suffolk,2022-2023,141236,Alde Valley Academy,Leiston,IP16 4BG,586,35.9,-0.78
+Suffolk,2022-2023,137459,The Ashley School,Lowestoft,NR32 4EU,158,0.7,-1.52
+Suffolk,2022-2023,142759,Benjamin Britten Academy of Music and Mathematics,Lowestoft,NR32 4PZ,1250,43.2,-0.28
+Suffolk,2022-2023,124879,Bramfield House School,Halesworth,IP19 9AB,112,3.3,NP
+Suffolk,2022-2023,138250,Breckland School,Brandon,IP27 0PE,566,42.8,-0.01
+Suffolk,2022-2023,147162,The Bridge School,Ipswich,IP8 3ND,165,NE,NE
+Suffolk,2022-2023,135252,Broadlands Hall,Haverhill,CB9 7UA,24,SUPP,NP
+Suffolk,2022-2023,124893,Brookes UK,Bury St Edmunds,IP28 6QJ,144,1.8,NP
+Suffolk,2022-2023,136998,Bungay High School,Bungay,NR35 1RW,946,45.1,-0.06
+Suffolk,2022-2023,136990,Bury St Edmunds County High School,Bury St Edmunds,IP32 6RF,659,46.4,-0.17
+Suffolk,2022-2023,138162,Castle Manor Academy,Haverhill,CB9 9JE,732,43.8,0.04
+Suffolk,2022-2023,124890,Centre Academy East Anglia,Ipswich,IP7 7QR,59,44.6,NP
+Suffolk,2022-2023,138373,Chantry Academy,Ipswich,IP2 9LR,934,34.6,-0.59
+Suffolk,2022-2023,139732,Churchill Special Free School,Haverhill,CB9 0LB,69,23.5,-0.35
+Suffolk,2022-2023,144214,Claydon High School,Ipswich,IP6 0EG,774,45.6,-0.07
+Suffolk,2022-2023,136827,Copleston High School,Ipswich,IP4 5HD,1887,51.0,0.56
+Suffolk,2022-2023,124886,Culford School,Suffolk,IP4 4SN,848,32.3,NP
+Suffolk,2022-2023,136416,Debenham High School,Stowmarket,IP14 6BL,681,55.6,0.71
+Suffolk,2022-2023,137218,East Bergholt High School,Colchester,CO7 6RJ,900,44.9,-0.02
+Suffolk,2022-2023,137134,East Point Academy,Lowestoft,NR33 0UQ,866,44.9,-0.06
+Suffolk,2022-2023,136834,Farlingaye High School,Woodbridge,IP12 4JX,1923,48.1,0.04
+Suffolk,2022-2023,124899,Felixstowe International College,Felixstowe,IP11 7NA,30,22.2,NP
+Suffolk,2022-2023,137321,Felixstowe School,Felixstowe,IP11 9QR,1228,39.1,-0.45
+Suffolk,2022-2023,124892,Finborough School,Stowmarket,IP14 3EF,680,43.4,NP
+Suffolk,2022-2023,124884,Framlingham College,Woodbridge,IP13 9EY,578,6.7,NP
+Suffolk,2022-2023,130855,Gable End,Hitcham,IP7 7NL,6,SUPP,NP
+Suffolk,2022-2023,136918,Hadleigh High School,Ipswich,IP7 5HU,763,46.3,-0.01
+Suffolk,2022-2023,136271,Hartismere School,Eye,IP23 7BL,1048,52.5,0.30
+Suffolk,2022-2023,124903,Hillside Special School,Sudbury,CO10 1NN,85,SUPP,SUPP
+Suffolk,2022-2023,137208,Holbrook Academy,Ipswich,IP9 2QX,586,43.3,-0.28
+Suffolk,2022-2023,136453,Ipswich Academy,Ipswich,IP3 0SP,1001,34.7,-0.44
+Suffolk,2022-2023,124888,Ipswich High School,NA,IP9 1AZ,498,44.5,NP
+Suffolk,2022-2023,124881,Ipswich School,Ipswich,IP1 3SG,1145,69.1,NP
+Suffolk,2022-2023,136969,Kesgrave High School,Ipswich,IP5 2PB,1875,47.9,0.10
+Suffolk,2022-2023,124856,King Edward VI CEVC School,Bury St Edmunds,IP33 3BH,1196,45.3,0.05
+Suffolk,2022-2023,139867,Mildenhall College Academy,Mildenhall,IP28 7JX,1311,42.0,-0.06
+Suffolk,2022-2023,146332,New Skill Centre,Ipswich,IP3 9QR,45,8.3,NP
+Suffolk,2022-2023,140669,Newmarket Academy,Newmarket,CB8 0EB,836,40.9,-0.34
+Suffolk,2022-2023,124840,Northgate High School,Ipswich,IP4 3DL,1732,49.6,0.08
+Suffolk,2022-2023,127003,On Track Education Mildenhall,Mildenhall,IP28 7RD,27,6.9,NP
+Suffolk,2022-2023,134480,OneSchool Global UK Colchester Campus,Colchester,CO6 4RW,133,59.0,NP
+Suffolk,2022-2023,139403,Ormiston Denes Academy,Lowestoft,NR32 4AH,753,36.2,-0.27
+Suffolk,2022-2023,137674,Ormiston Endeavour Academy,Ipswich,IP1 6SG,557,35.6,-0.28
+Suffolk,2022-2023,138506,Ormiston Sudbury Academy,Sudbury,CO10 1NW,703,35.8,-0.62
+Suffolk,2022-2023,146909,Pakefield High School,Lowestoft,NR33 7AQ,687,36.1,-0.74
+Suffolk,2022-2023,137433,Priory School,Bury St Edmunds,IP32 7BH,215,0.2,-1.56
+Suffolk,2022-2023,146418,Riverwalk School,Bury St. Edmunds,IP33 2PD,206,NE,NE
+Suffolk,2022-2023,124889,Royal Hospital School,Ipswich,IP9 2RX,686,55.1,NP
+Suffolk,2022-2023,143911,The Ryes College,Sudbury,CO10 5NA,23,SUPP,NP
+Suffolk,2022-2023,137849,St Alban's Catholic High School,Ipswich,IP4 3NJ,1023,47.7,0.10
+Suffolk,2022-2023,149285,St Benedict's Catholic School,Bury St Edmunds,IP32 6RH,950,53.2,0.50
+Suffolk,2022-2023,124868,Saint Felix School,Southwold,IP18 6SD,279,41.9,NP
+Suffolk,2022-2023,124883,St Joseph's College,Ipswich,IP2 9DR,594,52.2,NP
+Suffolk,2022-2023,136322,Samuel Ward Academy,Haverhill,CB9 0LD,1219,44.6,-0.23
+Suffolk,2022-2023,138274,Set Beccles School,Beccles,NR34 7BQ,288,28.4,-1.68
+Suffolk,2022-2023,140047,Set Ixworth School,Ixworth,IP31 2HS,482,40.5,-0.34
+Suffolk,2022-2023,138273,Set Saxmundham School,Saxmundham,IP17 1DZ,222,30.1,-1.01
+Suffolk,2022-2023,147849,Sir Bobby Robson School,Ipswich,IP3 9FA,65,0.3,SUPP
+Suffolk,2022-2023,137055,Sir John Leman High School,Beccles,NR34 9PG,1391,48.0,0.18
+Suffolk,2022-2023,124865,Stoke College,Sudbury,CO10 8JE,150,31.1,NP
+Suffolk,2022-2023,140032,Stoke High School - Ormiston Academy,Ipswich,IP2 8PL,742,36.7,0.07
+Suffolk,2022-2023,141407,Stone Lodge Academy,Ipswich,IP2 9HW,169,NE,NE
+Suffolk,2022-2023,136757,Stour Valley Community School,Sudbury,CO10 8PJ,586,47.6,-0.05
+Suffolk,2022-2023,145055,Stowmarket High School,Stowmarket,IP14 1QR,872,43.0,-0.10
+Suffolk,2022-2023,143362,Stowupland High School,Stowmarket,IP14 4BQ,1003,40.0,-0.23
+Suffolk,2022-2023,137901,Stradbroke High School,Eye,IP21 5JN,355,51.8,0.66
+Suffolk,2022-2023,124870,Summerhill School,Leiston,IP16 4HY,62,12.4,NP
+Suffolk,2022-2023,149151,Sunrise Academy,Lowestoft,NR33 8AX,41,2.0,SUPP
+Suffolk,2022-2023,140969,Sybil Andrews Academy,Bury St. Edmunds,IP32 7QB,682,42.5,-0.05
+Suffolk,2022-2023,141639,Thomas Gainsborough School,Sudbury,CO10 0NH,1576,50.3,0.28
+Suffolk,2022-2023,136782,Thomas Mills High School,Woodbridge,IP13 9HE,1092,48.2,0.02
+Suffolk,2022-2023,137838,Thomas Wolsey Ormiston Academy,Ipswich,IP1 6SG,106,NE,NE
+Suffolk,2022-2023,124802,Thurston Community College,Bury St Edmunds,IP31 3PB,1570,45.8,-0.14
+Suffolk,2022-2023,146431,Warren School,Lowestoft,NR33 8HT,123,SUPP,SUPP
+Suffolk,2022-2023,139288,Westbourne Academy,Ipswich,IP1 5JN,1027,40.0,-0.30
+Suffolk,2022-2023,148058,Wetheringsett Manor School,Suffolk,IP14 5QX,40,SUPP,NP
+Suffolk,2022-2023,124887,Woodbridge School,Woodbridge,IP12 4JH,745,39.7,NP
+Suffolk,2022-2023,NA,NA,NA,NA,43564,43.5,-0.10
+Suffolk,2022-2023,NA,NA,NA,NA,4129401,44.6,NA
+Suffolk,2023-2024,141236,Alde Valley Academy,Leiston,IP16 4BG,643,40.6,-0.33
+Suffolk,2023-2024,137459,The Ashley School,Lowestoft,NR32 4EU,167,0.8,-1.54
+Suffolk,2023-2024,138274,Beccles High School,Beccles,NR34 7BQ,288,30.9,-1.15
+Suffolk,2023-2024,142759,Benjamin Britten Academy of Music and Mathematics,Lowestoft,NR32 4PZ,1259,46.4,-0.12
+Suffolk,2023-2024,124879,Bramfield House School,Halesworth,IP19 9AB,111,9.4,NP
+Suffolk,2023-2024,138250,Breckland School,Brandon,IP27 0PE,607,38,-0.34
+Suffolk,2023-2024,147162,The Bridge School,Ipswich,IP8 3ND,182,NE,NE
+Suffolk,2023-2024,135252,Broadlands Hall,Haverhill,CB9 7UA,37,NE,NP
+Suffolk,2023-2024,124893,Brookes UK,Bury St Edmunds,IP28 6QJ,158,4.8,NP
+Suffolk,2023-2024,136998,Bungay High School,Bungay,NR35 1RW,985,46,0.08
+Suffolk,2023-2024,136990,Bury St Edmunds County High School,Bury St Edmunds,IP32 6RF,855,46.2,-0.09
+Suffolk,2023-2024,149442,Cambian Dunbroch School,Newmarket,CB8 7LF,4,SUPP,NP
+Suffolk,2023-2024,148541,Castle EAST School,Bungay,NR35 1JS,78,19.1,-0.97
+Suffolk,2023-2024,138162,Castle Manor Academy,Haverhill,CB9 9JE,751,41.1,-0.13
+Suffolk,2023-2024,124890,Centre Academy East Anglia,Ipswich,IP7 7QR,72,7.6,NP
+Suffolk,2023-2024,138373,Chantry Academy,Ipswich,IP2 9LR,950,35.5,-0.51
+Suffolk,2023-2024,139732,Churchill Special Free School,Haverhill,CB9 0LB,70,25.9,-0.11
+Suffolk,2023-2024,144214,Claydon High School,Ipswich,IP6 0EG,768,44.1,-0.18
+Suffolk,2023-2024,136827,Copleston High School,Ipswich,IP4 5HD,1936,49.2,0.34
+Suffolk,2023-2024,124886,Culford School,Bury St. Edmunds,IP28 6TX,877,28.2,NP
+Suffolk,2023-2024,136416,Debenham High School,Stowmarket,IP14 6BL,687,55.4,0.76
+Suffolk,2023-2024,137218,East Bergholt High School,Colchester,CO7 6RJ,893,47.4,0.09
+Suffolk,2023-2024,137134,East Point Academy,Lowestoft,NR33 0UQ,865,41.6,-0.39
+Suffolk,2023-2024,136834,Farlingaye High School,Woodbridge,IP12 4JX,1912,45.5,-0.15
+Suffolk,2023-2024,124899,Felixstowe International College,Felixstowe,IP11 7NA,32,SUPP,NP
+Suffolk,2023-2024,137321,Felixstowe School,Felixstowe,IP11 9QR,1245,35.8,-0.48
+Suffolk,2023-2024,124892,Finborough School,Stowmarket,IP14 3EF,659,37,NP
+Suffolk,2023-2024,124884,Framlingham College,Woodbridge,IP13 9EY,579,47.2,NP
+Suffolk,2023-2024,130855,Gable End,Hitcham,IP7 7NL,5,SUPP,NP
+Suffolk,2023-2024,136918,Hadleigh High School,Ipswich,IP7 5HU,769,44.6,-0.16
+Suffolk,2023-2024,136271,Hartismere School,Eye,IP23 7BL,1063,51.5,0.19
+Suffolk,2023-2024,124903,Hillside Special School,Sudbury,CO10 1NN,85,SUPP,SUPP
+Suffolk,2023-2024,137208,Holbrook Academy,Ipswich,IP9 2QX,580,38.4,-0.61
+Suffolk,2023-2024,136453,Ipswich Academy,Ipswich,IP3 0SP,1044,35.7,-0.54
+Suffolk,2023-2024,124888,Ipswich High School,NA,IP9 1AZ,539,40.6,NP
+Suffolk,2023-2024,124881,Ipswich School,Ipswich,IP1 3SG,1110,70.5,NP
+Suffolk,2023-2024,140047,Ixworth High School,Ixworth,IP31 2HS,528,36.4,-0.82
+Suffolk,2023-2024,136969,Kesgrave High School,Ipswich,IP5 2PB,1841,50.6,0.17
+Suffolk,2023-2024,124856,King Edward VI CEVC School,Bury St Edmunds,IP33 3BH,1197,42.9,-0.1
+Suffolk,2023-2024,139867,Mildenhall College Academy,Mildenhall,IP28 7JX,1330,39.8,-0.29
+Suffolk,2023-2024,148425,Ness Point School,NA,NR32 1NL,19,SUPP,NP
+Suffolk,2023-2024,146332,New Skill Centre,Ipswich,IP3 9QR,59,6.2,NP
+Suffolk,2023-2024,140669,Newmarket Academy,Newmarket,CB8 0EB,831,42.5,-0.5
+Suffolk,2023-2024,124840,Northgate High School,Ipswich,IP4 3DL,1708,51.2,0.35
+Suffolk,2023-2024,127003,On Track Education Mildenhall,Mildenhall,IP28 7RD,32,6.2,NP
+Suffolk,2023-2024,134480,OneSchool Global UK Colchester Campus,Colchester,CO6 4RW,126,51.8,NP
+Suffolk,2023-2024,139403,Ormiston Denes Academy,Lowestoft,NR32 4AH,767,35.7,-0.38
+Suffolk,2023-2024,137674,Ormiston Endeavour Academy,Ipswich,IP1 6SG,679,38.9,-0.09
+Suffolk,2023-2024,138506,Ormiston Sudbury Academy,Sudbury,CO10 1NW,692,41.3,-0.3
+Suffolk,2023-2024,146909,Pakefield High School,Lowestoft,NR33 7AQ,687,39.1,-0.53
+Suffolk,2023-2024,137433,Priory School,Bury St Edmunds,IP32 7BH,207,0.9,-1.55
+Suffolk,2023-2024,146418,Riverwalk School,Bury St. Edmunds,IP33 2PD,203,SUPP,SUPP
+Suffolk,2023-2024,124889,Royal Hospital School,Ipswich,IP9 2RX,611,60.5,NP
+Suffolk,2023-2024,143911,The Ryes College,Sudbury,CO10 5NA,26,SUPP,NP
+Suffolk,2023-2024,137849,St Alban's Catholic High School,Ipswich,IP4 3NJ,1016,48.9,0.13
+Suffolk,2023-2024,149285,St Benedict's Catholic School,Bury St Edmunds,IP32 6RH,976,51.1,0.17
+Suffolk,2023-2024,124868,Saint Felix School,Southwold,IP18 6SD,230,42.6,NP
+Suffolk,2023-2024,124883,St Joseph's College,Ipswich,IP2 9DR,594,46,NP
+Suffolk,2023-2024,136322,Samuel Ward Academy,Haverhill,CB9 0LD,1176,43.2,-0.23
+Suffolk,2023-2024,138273,Set Saxmundham School,Saxmundham,IP17 1DZ,109,32,-1.18
+Suffolk,2023-2024,147849,Sir Bobby Robson School,Ipswich,IP3 9FA,64,1.6,-2.3
+Suffolk,2023-2024,137055,Sir John Leman High School,Beccles,NR34 9PG,1443,46.1,-0.22
+Suffolk,2023-2024,124865,Stoke College,Sudbury,CO10 8JE,119,35.8,NP
+Suffolk,2023-2024,140032,Stoke High School - Ormiston Academy,Ipswich,IP2 8PL,783,32.7,-0.41
+Suffolk,2023-2024,141407,Stone Lodge Academy,Ipswich,IP2 9HW,170,NE,NE
+Suffolk,2023-2024,136757,Stour Valley Community School,Sudbury,CO10 8PJ,579,47.4,-0.14
+Suffolk,2023-2024,145055,Stowmarket High School,Stowmarket,IP14 1QR,901,45.4,-0.03
+Suffolk,2023-2024,151384,Stowupland High School,Stowmarket,IP14 4BQ,NEW,NA,NA
+Suffolk,2023-2024,143362,Stowupland High School,Stowmarket,IP14 4BQ,1008,43.4,-0.13
+Suffolk,2023-2024,137901,Stradbroke High School,Eye,IP21 5JN,353,45.9,0.37
+Suffolk,2023-2024,124870,Summerhill School,Leiston,IP16 4HY,51,SUPP,NP
+Suffolk,2023-2024,149151,Sunrise Academy,Lowestoft,NR33 8AX,39,0.8,-2.03
+Suffolk,2023-2024,140969,Sybil Andrews Academy,Bury St. Edmunds,IP32 7QB,639,47.5,0.15
+Suffolk,2023-2024,141639,Thomas Gainsborough School,Sudbury,CO10 0NH,1584,48.4,0.21
+Suffolk,2023-2024,136782,Thomas Mills High School & Sixth Form,Woodbridge,IP13 9HE,1030,48.8,0.1
+Suffolk,2023-2024,137838,Thomas Wolsey Ormiston Academy,Ipswich,IP1 6SG,104,NE,NE
+Suffolk,2023-2024,124802,Thurston Community College,Bury St Edmunds,IP31 3PB,1499,44.4,-0.16
+Suffolk,2023-2024,146431,Warren School,Lowestoft,NR33 8HT,131,NE,NE
+Suffolk,2023-2024,139288,Westbourne Academy,Ipswich,IP1 5JN,1068,41.6,-0.38
+Suffolk,2023-2024,148058,Wetheringsett Manor School,Suffolk,IP14 5QX,62,13.4,NP
+Suffolk,2023-2024,149072,Woodbridge Road Academy,Ipswich,IP4 2EB,64,SUPP,SUPP
+Suffolk,2023-2024,124887,Woodbridge School,Woodbridge,IP12 4JH,761,40.1,NP
+Suffolk,2023-2024,NA,NA,NA,NA,44145,43.2,-0.16
+Suffolk,2023-2024,NA,NA,NA,NA,4175986,44.2,NA
+Suffolk,2024-2025,141236,Alde Valley Academy,Leiston,IP16 4BG,674,33.7,NA
+Suffolk,2024-2025,137459,The Ashley School,Lowestoft,NR32 4EU,189,0.6,NA
+Suffolk,2024-2025,138274,Beccles High School,Beccles,NR34 7BQ,238,27.6,NA
+Suffolk,2024-2025,142759,Benjamin Britten Academy of Music and Mathematics,Lowestoft,NR32 4PZ,1262,44.9,NA
+Suffolk,2024-2025,124879,Bramfield House School,Halesworth,IP19 9AB,116,3.3,NA
+Suffolk,2024-2025,138250,Breckland School,Brandon,IP27 0PE,613,42.4,NA
+Suffolk,2024-2025,147162,The Bridge School,Ipswich,IP8 3ND,216,NE,NA
+Suffolk,2024-2025,135252,Broadlands Hall,Haverhill,CB9 7UA,45,SUPP,NA
+Suffolk,2024-2025,136998,Bungay High School,Bungay,NR35 1RW,996,41.7,NA
+Suffolk,2024-2025,136990,Bury St Edmunds County High School,Bury St Edmunds,IP32 6RF,739,49.8,NA
+Suffolk,2024-2025,149442,Cambian Dunbroch School,Newmarket,CB8 7LF,9,SUPP,NA
+Suffolk,2024-2025,148541,Castle EAST School,Bungay,NR35 1JS,120,9,NA
+Suffolk,2024-2025,138162,Castle Manor Academy,Haverhill,CB9 9JE,757,40.3,NA
+Suffolk,2024-2025,124890,Centre Academy East Anglia,Ipswich,IP7 7QR,83,10.7,NA
+Suffolk,2024-2025,138373,Chantry Academy,Ipswich,IP2 9LR,984,33.9,NA
+Suffolk,2024-2025,139732,Churchill Special Free School,Haverhill,CB9 0LB,71,34.1,NA
+Suffolk,2024-2025,144214,Claydon High School,Ipswich,IP6 0EG,771,45,NA
+Suffolk,2024-2025,148808,Compass Community School Aylward Park,NA,IP16 4AX,9,SUPP,NA
+Suffolk,2024-2025,136827,Copleston High School,Ipswich,IP4 5HD,1937,46.9,NA
+Suffolk,2024-2025,124886,Culford School,Bury St. Edmunds,IP28 6TX,895,31.3,NA
+Suffolk,2024-2025,136416,Debenham High School,Stowmarket,IP14 6BL,699,55.7,NA
+Suffolk,2024-2025,137218,East Bergholt High School,Colchester,CO7 6RJ,894,47.8,NA
+Suffolk,2024-2025,137134,East Point Academy,Lowestoft,NR33 0UQ,826,39.5,NA
+Suffolk,2024-2025,136834,Farlingaye High School,Woodbridge,IP12 4JX,1883,43.8,NA
+Suffolk,2024-2025,124899,Felixstowe International College,Felixstowe,IP11 7NA,33,SUPP,NA
+Suffolk,2024-2025,137321,Felixstowe School,Felixstowe,IP11 9QR,1211,38.5,NA
+Suffolk,2024-2025,124892,Finborough School,Stowmarket,IP14 3EF,680,37.5,NA
+Suffolk,2024-2025,124884,Framlingham College,Woodbridge,IP13 9EY,557,43.5,NA
+Suffolk,2024-2025,130855,Gable End,Hitcham,IP7 7NL,2,SUPP,NA
+Suffolk,2024-2025,136918,Hadleigh High School,Ipswich,IP7 5HU,731,43.6,NA
+Suffolk,2024-2025,136271,Hartismere School,Eye,IP23 7BL,1051,53,NA
+Suffolk,2024-2025,124903,Hillside Special School,Sudbury,CO10 1NN,86,SUPP,NA
+Suffolk,2024-2025,137208,Holbrook Academy,Ipswich,IP9 2QX,593,41.2,NA
+Suffolk,2024-2025,136453,Ipswich Academy,Ipswich,IP3 0SP,1006,37.6,NA
+Suffolk,2024-2025,124888,Ipswich High School,NA,IP9 1AZ,534,48.6,NA
+Suffolk,2024-2025,124881,Ipswich School,Ipswich,IP1 3SG,1132,68.1,NA
+Suffolk,2024-2025,140047,Ixworth High School,Ixworth,IP31 2HS,547,44,NA
+Suffolk,2024-2025,136969,Kesgrave High School,Ipswich,IP5 2PB,1858,49.7,NA
+Suffolk,2024-2025,124856,King Edward VI CEVC School,Bury St Edmunds,IP33 3BH,1199,45.4,NA
+Suffolk,2024-2025,135689,The Meadows Montessori School,Ipswich,IP1 6AR,68,41.1,NA
+Suffolk,2024-2025,139867,Mildenhall College Academy,Mildenhall,IP28 7JX,1338,37.4,NA
+Suffolk,2024-2025,148425,Ness Point School,NA,NR32 1NL,25,NE,NA
+Suffolk,2024-2025,146332,New Skill Centre,Ipswich,IP3 9QR,60,10.9,NA
+Suffolk,2024-2025,140669,Newmarket Academy,Newmarket,CB8 0EB,813,45.9,NA
+Suffolk,2024-2025,124840,Northgate High School,Ipswich,IP4 3DL,1709,50.6,NA
+Suffolk,2024-2025,127003,On Track Education Mildenhall,Mildenhall,IP28 7RD,43,3.7,NA
+Suffolk,2024-2025,134480,OneSchool Global UK Colchester Campus,Colchester,CO6 4RW,131,58.2,NA
+Suffolk,2024-2025,139403,Ormiston Denes Academy,Lowestoft,NR32 4AH,730,40.5,NA
+Suffolk,2024-2025,137674,Ormiston Endeavour Academy,Ipswich,IP1 6SG,739,42.8,NA
+Suffolk,2024-2025,138506,Ormiston Sudbury Academy,Sudbury,CO10 1NW,679,39.6,NA
+Suffolk,2024-2025,146909,Pakefield High School,Lowestoft,NR33 7AQ,701,38.4,NA
+Suffolk,2024-2025,137433,Priory School,Bury St Edmunds,IP32 7BH,224,0.1,NA
+Suffolk,2024-2025,146418,Riverwalk School,Bury St. Edmunds,IP33 2PD,218,NE,NA
+Suffolk,2024-2025,124889,Royal Hospital School,Ipswich,IP9 2RX,545,50.9,NA
+Suffolk,2024-2025,143911,The Ryes College,Sudbury,CO10 5NA,29,3.8,NA
+Suffolk,2024-2025,137849,St Alban's Catholic High School,Ipswich,IP4 3NJ,996,46.9,NA
+Suffolk,2024-2025,149285,St Benedict's Catholic School,Bury St Edmunds,IP32 6RH,976,49.8,NA
+Suffolk,2024-2025,124868,Saint Felix School,Southwold,IP18 6SD,244,41.1,NA
+Suffolk,2024-2025,124883,St Joseph's College,Ipswich,IP2 9DR,577,54.7,NA
+Suffolk,2024-2025,136322,Samuel Ward Academy,Haverhill,CB9 0LD,1152,43.8,NA
+Suffolk,2024-2025,147849,Sir Bobby Robson School,Ipswich,IP3 9FA,66,2,NA
+Suffolk,2024-2025,137055,Sir John Leman High School,Beccles,NR34 9PG,1439,44.8,NA
+Suffolk,2024-2025,149108,Sir Peter Hall School,Bury St. Edmunds,IP32 7PJ,56,1,NA
+Suffolk,2024-2025,124865,Stoke College,Sudbury,CO10 8JE,104,36.2,NA
+Suffolk,2024-2025,140032,Stoke High School - Ormiston Academy,Ipswich,IP2 8PL,790,34.3,NA
+Suffolk,2024-2025,141407,Stone Lodge Academy,Ipswich,IP2 9HW,173,0.4,NA
+Suffolk,2024-2025,136757,Stour Valley Community School,Sudbury,CO10 8PJ,569,44.5,NA
+Suffolk,2024-2025,145055,Stowmarket High School,Stowmarket,IP14 1QR,896,40.5,NA
+Suffolk,2024-2025,151384,Stowupland High School,Stowmarket,IP14 4BQ,897,41.1,NA
+Suffolk,2024-2025,137901,Stradbroke High School,Eye,IP21 5JN,339,44.3,NA
+Suffolk,2024-2025,124870,Summerhill School,Leiston,IP16 4HY,53,SUPP,NA
+Suffolk,2024-2025,149151,Sunrise Academy,Lowestoft,NR33 8AX,44,2.5,NA
+Suffolk,2024-2025,140969,Sybil Andrews Academy,Bury St. Edmunds,IP32 7QB,627,49.5,NA
+Suffolk,2024-2025,141639,Thomas Gainsborough School,Sudbury,CO10 0NH,1615,46.1,NA
+Suffolk,2024-2025,136782,Thomas Mills High School & Sixth Form,Woodbridge,IP13 9HE,1001,48.4,NA
+Suffolk,2024-2025,137838,Thomas Wolsey Ormiston Academy,Ipswich,IP1 6SG,103,SUPP,NA
+Suffolk,2024-2025,124802,Thurston Community College,Bury St Edmunds,IP31 3PB,1484,46.9,NA
+Suffolk,2024-2025,146431,Warren School,Lowestoft,NR33 8HT,141,NE,NA
+Suffolk,2024-2025,139288,Westbourne Academy,Ipswich,IP1 5JN,1038,39.7,NA
+Suffolk,2024-2025,148058,Wetheringsett Manor School,Stowmarket,IP14 5QX,98,12.6,NA
+Suffolk,2024-2025,149072,Woodbridge Road Academy,Ipswich,IP4 2EB,75,12.8,NA
+Suffolk,2024-2025,124887,Woodbridge School,Woodbridge,IP12 4JH,739,40.4,NA
+Suffolk,2024-2025,NA,NA,NA,NA,43779,42.8,NA
+Suffolk,2024-2025,NA,NA,NA,NA,4183407,43.8,NA
+Suffolk,2024-2025,NA,NA,NA,NA,3736998,46.1,NA

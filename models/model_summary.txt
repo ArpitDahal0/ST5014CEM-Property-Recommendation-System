@@ -1,0 +1,39 @@
+
+Call:
+lm(formula = price ~ county + district + property_type + year, 
+    data = train)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+  -761082    -85822    -27964     37211 130200453 
+
+Coefficients: (1 not defined because of singularities)
+                                     Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                            407847       7234  56.383  < 2e-16 ***
+countySUFFOLK                           68672      10011   6.859 6.94e-12 ***
+districtBRECKLAND                      -39021       8851  -4.409 1.04e-05 ***
+districtBROADLAND                       -3270       8950  -0.365  0.71479    
+districtEAST SUFFOLK                   -59198       9243  -6.404 1.52e-10 ***
+districtGREAT YARMOUTH                -117125       9765 -11.994  < 2e-16 ***
+districtIPSWICH                        -61280      10673  -5.741 9.41e-09 ***
+districtKING'S LYNN AND WEST NORFOLK   -20967       8787  -2.386  0.01703 *  
+districtMID SUFFOLK                    -32143      10432  -3.081  0.00206 ** 
+districtNORTH NORFOLK                   13684       9485   1.443  0.14912    
+districtNORWICH                         30068       9553   3.148  0.00165 ** 
+districtSOUTH NORFOLK                      NA         NA      NA       NA    
+districtWEST SUFFOLK                   -38318       9800  -3.910 9.23e-05 ***
+property_typeF                        -264294       7358 -35.918  < 2e-16 ***
+property_typeO                         254563       8006  31.795  < 2e-16 ***
+property_typeS                        -150916       4857 -31.074  < 2e-16 ***
+property_typeT                        -189954       5102 -37.232  < 2e-16 ***
+year2022                                33500       5451   6.145 8.01e-10 ***
+year2023                                22494       5849   3.846  0.00012 ***
+year2024                                17415       5697   3.057  0.00224 ** 
+year2025                                 8531       5726   1.490  0.13626    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 671000 on 129676 degrees of freedom
+Multiple R-squared:  0.03737,	Adjusted R-squared:  0.03723 
+F-statistic:   265 on 19 and 129676 DF,  p-value: < 2.2e-16
+

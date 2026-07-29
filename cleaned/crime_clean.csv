@@ -1,0 +1,1009 @@
+county,month,crime_type,crimes
+Norfolk,2023-06,Anti-social behaviour,1008
+Norfolk,2023-06,Bicycle theft,62
+Norfolk,2023-06,Burglary,146
+Norfolk,2023-06,Criminal damage and arson,564
+Norfolk,2023-06,Drugs,176
+Norfolk,2023-06,Other crime,129
+Norfolk,2023-06,Other theft,393
+Norfolk,2023-06,Possession of weapons,79
+Norfolk,2023-06,Public order,500
+Norfolk,2023-06,Robbery,31
+Norfolk,2023-06,Shoplifting,443
+Norfolk,2023-06,Theft from the person,32
+Norfolk,2023-06,Vehicle crime,90
+Norfolk,2023-06,Violence and sexual offences,2539
+Norfolk,2023-07,Anti-social behaviour,998
+Norfolk,2023-07,Bicycle theft,77
+Norfolk,2023-07,Burglary,145
+Norfolk,2023-07,Criminal damage and arson,554
+Norfolk,2023-07,Drugs,152
+Norfolk,2023-07,Other crime,151
+Norfolk,2023-07,Other theft,370
+Norfolk,2023-07,Possession of weapons,65
+Norfolk,2023-07,Public order,489
+Norfolk,2023-07,Robbery,30
+Norfolk,2023-07,Shoplifting,453
+Norfolk,2023-07,Theft from the person,47
+Norfolk,2023-07,Vehicle crime,121
+Norfolk,2023-07,Violence and sexual offences,2591
+Norfolk,2023-08,Anti-social behaviour,948
+Norfolk,2023-08,Bicycle theft,72
+Norfolk,2023-08,Burglary,161
+Norfolk,2023-08,Criminal damage and arson,568
+Norfolk,2023-08,Drugs,147
+Norfolk,2023-08,Other crime,130
+Norfolk,2023-08,Other theft,385
+Norfolk,2023-08,Possession of weapons,77
+Norfolk,2023-08,Public order,406
+Norfolk,2023-08,Robbery,20
+Norfolk,2023-08,Shoplifting,419
+Norfolk,2023-08,Theft from the person,29
+Norfolk,2023-08,Vehicle crime,126
+Norfolk,2023-08,Violence and sexual offences,2400
+Norfolk,2023-09,Anti-social behaviour,821
+Norfolk,2023-09,Bicycle theft,85
+Norfolk,2023-09,Burglary,149
+Norfolk,2023-09,Criminal damage and arson,504
+Norfolk,2023-09,Drugs,154
+Norfolk,2023-09,Other crime,137
+Norfolk,2023-09,Other theft,378
+Norfolk,2023-09,Possession of weapons,59
+Norfolk,2023-09,Public order,418
+Norfolk,2023-09,Robbery,33
+Norfolk,2023-09,Shoplifting,385
+Norfolk,2023-09,Theft from the person,30
+Norfolk,2023-09,Vehicle crime,134
+Norfolk,2023-09,Violence and sexual offences,2386
+Norfolk,2023-10,Anti-social behaviour,691
+Norfolk,2023-10,Bicycle theft,82
+Norfolk,2023-10,Burglary,145
+Norfolk,2023-10,Criminal damage and arson,559
+Norfolk,2023-10,Drugs,136
+Norfolk,2023-10,Other crime,162
+Norfolk,2023-10,Other theft,404
+Norfolk,2023-10,Possession of weapons,72
+Norfolk,2023-10,Public order,418
+Norfolk,2023-10,Robbery,31
+Norfolk,2023-10,Shoplifting,400
+Norfolk,2023-10,Theft from the person,28
+Norfolk,2023-10,Vehicle crime,208
+Norfolk,2023-10,Violence and sexual offences,2439
+Norfolk,2023-11,Anti-social behaviour,598
+Norfolk,2023-11,Bicycle theft,57
+Norfolk,2023-11,Burglary,169
+Norfolk,2023-11,Criminal damage and arson,547
+Norfolk,2023-11,Drugs,142
+Norfolk,2023-11,Other crime,119
+Norfolk,2023-11,Other theft,364
+Norfolk,2023-11,Possession of weapons,67
+Norfolk,2023-11,Public order,354
+Norfolk,2023-11,Robbery,20
+Norfolk,2023-11,Shoplifting,379
+Norfolk,2023-11,Theft from the person,25
+Norfolk,2023-11,Vehicle crime,161
+Norfolk,2023-11,Violence and sexual offences,2267
+Norfolk,2023-12,Anti-social behaviour,563
+Norfolk,2023-12,Bicycle theft,34
+Norfolk,2023-12,Burglary,168
+Norfolk,2023-12,Criminal damage and arson,471
+Norfolk,2023-12,Drugs,85
+Norfolk,2023-12,Other crime,123
+Norfolk,2023-12,Other theft,332
+Norfolk,2023-12,Possession of weapons,67
+Norfolk,2023-12,Public order,303
+Norfolk,2023-12,Robbery,27
+Norfolk,2023-12,Shoplifting,328
+Norfolk,2023-12,Theft from the person,27
+Norfolk,2023-12,Vehicle crime,97
+Norfolk,2023-12,Violence and sexual offences,2300
+Norfolk,2024-01,Anti-social behaviour,595
+Norfolk,2024-01,Bicycle theft,49
+Norfolk,2024-01,Burglary,167
+Norfolk,2024-01,Criminal damage and arson,466
+Norfolk,2024-01,Drugs,131
+Norfolk,2024-01,Other crime,164
+Norfolk,2024-01,Other theft,319
+Norfolk,2024-01,Possession of weapons,80
+Norfolk,2024-01,Public order,345
+Norfolk,2024-01,Robbery,22
+Norfolk,2024-01,Shoplifting,389
+Norfolk,2024-01,Theft from the person,29
+Norfolk,2024-01,Vehicle crime,109
+Norfolk,2024-01,Violence and sexual offences,2252
+Norfolk,2024-02,Anti-social behaviour,627
+Norfolk,2024-02,Bicycle theft,43
+Norfolk,2024-02,Burglary,168
+Norfolk,2024-02,Criminal damage and arson,469
+Norfolk,2024-02,Drugs,159
+Norfolk,2024-02,Other crime,149
+Norfolk,2024-02,Other theft,286
+Norfolk,2024-02,Possession of weapons,67
+Norfolk,2024-02,Public order,317
+Norfolk,2024-02,Robbery,33
+Norfolk,2024-02,Shoplifting,364
+Norfolk,2024-02,Theft from the person,30
+Norfolk,2024-02,Vehicle crime,155
+Norfolk,2024-02,Violence and sexual offences,2089
+Norfolk,2024-03,Anti-social behaviour,791
+Norfolk,2024-03,Bicycle theft,38
+Norfolk,2024-03,Burglary,120
+Norfolk,2024-03,Criminal damage and arson,484
+Norfolk,2024-03,Drugs,148
+Norfolk,2024-03,Other crime,185
+Norfolk,2024-03,Other theft,293
+Norfolk,2024-03,Possession of weapons,72
+Norfolk,2024-03,Public order,386
+Norfolk,2024-03,Robbery,31
+Norfolk,2024-03,Shoplifting,424
+Norfolk,2024-03,Theft from the person,24
+Norfolk,2024-03,Vehicle crime,121
+Norfolk,2024-03,Violence and sexual offences,2348
+Norfolk,2024-04,Anti-social behaviour,722
+Norfolk,2024-04,Bicycle theft,52
+Norfolk,2024-04,Burglary,261
+Norfolk,2024-04,Criminal damage and arson,561
+Norfolk,2024-04,Drugs,150
+Norfolk,2024-04,Other crime,193
+Norfolk,2024-04,Other theft,406
+Norfolk,2024-04,Possession of weapons,68
+Norfolk,2024-04,Public order,379
+Norfolk,2024-04,Robbery,21
+Norfolk,2024-04,Shoplifting,470
+Norfolk,2024-04,Theft from the person,23
+Norfolk,2024-04,Vehicle crime,136
+Norfolk,2024-04,Violence and sexual offences,2323
+Norfolk,2024-05,Anti-social behaviour,932
+Norfolk,2024-05,Bicycle theft,60
+Norfolk,2024-05,Burglary,202
+Norfolk,2024-05,Criminal damage and arson,611
+Norfolk,2024-05,Drugs,179
+Norfolk,2024-05,Other crime,162
+Norfolk,2024-05,Other theft,396
+Norfolk,2024-05,Possession of weapons,89
+Norfolk,2024-05,Public order,426
+Norfolk,2024-05,Robbery,32
+Norfolk,2024-05,Shoplifting,492
+Norfolk,2024-05,Theft from the person,31
+Norfolk,2024-05,Vehicle crime,148
+Norfolk,2024-05,Violence and sexual offences,2354
+Norfolk,2024-06,Anti-social behaviour,910
+Norfolk,2024-06,Bicycle theft,66
+Norfolk,2024-06,Burglary,166
+Norfolk,2024-06,Criminal damage and arson,562
+Norfolk,2024-06,Drugs,161
+Norfolk,2024-06,Other crime,128
+Norfolk,2024-06,Other theft,361
+Norfolk,2024-06,Possession of weapons,63
+Norfolk,2024-06,Public order,436
+Norfolk,2024-06,Robbery,36
+Norfolk,2024-06,Shoplifting,405
+Norfolk,2024-06,Theft from the person,28
+Norfolk,2024-06,Vehicle crime,115
+Norfolk,2024-06,Violence and sexual offences,2369
+Norfolk,2024-07,Anti-social behaviour,999
+Norfolk,2024-07,Bicycle theft,54
+Norfolk,2024-07,Burglary,116
+Norfolk,2024-07,Criminal damage and arson,541
+Norfolk,2024-07,Drugs,131
+Norfolk,2024-07,Other crime,206
+Norfolk,2024-07,Other theft,335
+Norfolk,2024-07,Possession of weapons,60
+Norfolk,2024-07,Public order,491
+Norfolk,2024-07,Robbery,25
+Norfolk,2024-07,Shoplifting,473
+Norfolk,2024-07,Theft from the person,36
+Norfolk,2024-07,Vehicle crime,105
+Norfolk,2024-07,Violence and sexual offences,2374
+Norfolk,2024-08,Anti-social behaviour,1035
+Norfolk,2024-08,Bicycle theft,70
+Norfolk,2024-08,Burglary,134
+Norfolk,2024-08,Criminal damage and arson,522
+Norfolk,2024-08,Drugs,144
+Norfolk,2024-08,Other crime,174
+Norfolk,2024-08,Other theft,317
+Norfolk,2024-08,Possession of weapons,78
+Norfolk,2024-08,Public order,480
+Norfolk,2024-08,Robbery,35
+Norfolk,2024-08,Shoplifting,515
+Norfolk,2024-08,Theft from the person,42
+Norfolk,2024-08,Vehicle crime,124
+Norfolk,2024-08,Violence and sexual offences,2367
+Norfolk,2024-09,Anti-social behaviour,805
+Norfolk,2024-09,Bicycle theft,77
+Norfolk,2024-09,Burglary,147
+Norfolk,2024-09,Criminal damage and arson,501
+Norfolk,2024-09,Drugs,162
+Norfolk,2024-09,Other crime,173
+Norfolk,2024-09,Other theft,325
+Norfolk,2024-09,Possession of weapons,69
+Norfolk,2024-09,Public order,432
+Norfolk,2024-09,Robbery,27
+Norfolk,2024-09,Shoplifting,481
+Norfolk,2024-09,Theft from the person,40
+Norfolk,2024-09,Vehicle crime,113
+Norfolk,2024-09,Violence and sexual offences,2324
+Norfolk,2024-10,Anti-social behaviour,829
+Norfolk,2024-10,Bicycle theft,86
+Norfolk,2024-10,Burglary,152
+Norfolk,2024-10,Criminal damage and arson,506
+Norfolk,2024-10,Drugs,182
+Norfolk,2024-10,Other crime,164
+Norfolk,2024-10,Other theft,354
+Norfolk,2024-10,Possession of weapons,72
+Norfolk,2024-10,Public order,447
+Norfolk,2024-10,Robbery,42
+Norfolk,2024-10,Shoplifting,592
+Norfolk,2024-10,Theft from the person,38
+Norfolk,2024-10,Vehicle crime,139
+Norfolk,2024-10,Violence and sexual offences,2351
+Norfolk,2024-11,Anti-social behaviour,733
+Norfolk,2024-11,Bicycle theft,57
+Norfolk,2024-11,Burglary,140
+Norfolk,2024-11,Criminal damage and arson,490
+Norfolk,2024-11,Drugs,145
+Norfolk,2024-11,Other crime,168
+Norfolk,2024-11,Other theft,349
+Norfolk,2024-11,Possession of weapons,63
+Norfolk,2024-11,Public order,374
+Norfolk,2024-11,Robbery,22
+Norfolk,2024-11,Shoplifting,599
+Norfolk,2024-11,Theft from the person,33
+Norfolk,2024-11,Vehicle crime,182
+Norfolk,2024-11,Violence and sexual offences,2200
+Norfolk,2024-12,Anti-social behaviour,649
+Norfolk,2024-12,Bicycle theft,59
+Norfolk,2024-12,Burglary,134
+Norfolk,2024-12,Criminal damage and arson,455
+Norfolk,2024-12,Drugs,110
+Norfolk,2024-12,Other crime,166
+Norfolk,2024-12,Other theft,307
+Norfolk,2024-12,Possession of weapons,61
+Norfolk,2024-12,Public order,286
+Norfolk,2024-12,Robbery,17
+Norfolk,2024-12,Shoplifting,483
+Norfolk,2024-12,Theft from the person,21
+Norfolk,2024-12,Vehicle crime,165
+Norfolk,2024-12,Violence and sexual offences,2184
+Norfolk,2025-01,Anti-social behaviour,639
+Norfolk,2025-01,Bicycle theft,58
+Norfolk,2025-01,Burglary,170
+Norfolk,2025-01,Criminal damage and arson,513
+Norfolk,2025-01,Drugs,144
+Norfolk,2025-01,Other crime,183
+Norfolk,2025-01,Other theft,348
+Norfolk,2025-01,Possession of weapons,66
+Norfolk,2025-01,Public order,318
+Norfolk,2025-01,Robbery,37
+Norfolk,2025-01,Shoplifting,513
+Norfolk,2025-01,Theft from the person,34
+Norfolk,2025-01,Vehicle crime,136
+Norfolk,2025-01,Violence and sexual offences,2165
+Norfolk,2025-02,Anti-social behaviour,641
+Norfolk,2025-02,Bicycle theft,40
+Norfolk,2025-02,Burglary,183
+Norfolk,2025-02,Criminal damage and arson,441
+Norfolk,2025-02,Drugs,136
+Norfolk,2025-02,Other crime,142
+Norfolk,2025-02,Other theft,304
+Norfolk,2025-02,Possession of weapons,47
+Norfolk,2025-02,Public order,280
+Norfolk,2025-02,Robbery,34
+Norfolk,2025-02,Shoplifting,475
+Norfolk,2025-02,Theft from the person,20
+Norfolk,2025-02,Vehicle crime,138
+Norfolk,2025-02,Violence and sexual offences,1971
+Norfolk,2025-03,Anti-social behaviour,820
+Norfolk,2025-03,Bicycle theft,60
+Norfolk,2025-03,Burglary,201
+Norfolk,2025-03,Criminal damage and arson,506
+Norfolk,2025-03,Drugs,161
+Norfolk,2025-03,Other crime,181
+Norfolk,2025-03,Other theft,350
+Norfolk,2025-03,Possession of weapons,73
+Norfolk,2025-03,Public order,382
+Norfolk,2025-03,Robbery,36
+Norfolk,2025-03,Shoplifting,512
+Norfolk,2025-03,Theft from the person,28
+Norfolk,2025-03,Vehicle crime,133
+Norfolk,2025-03,Violence and sexual offences,2228
+Norfolk,2025-04,Anti-social behaviour,797
+Norfolk,2025-04,Bicycle theft,58
+Norfolk,2025-04,Burglary,128
+Norfolk,2025-04,Criminal damage and arson,497
+Norfolk,2025-04,Drugs,147
+Norfolk,2025-04,Other crime,185
+Norfolk,2025-04,Other theft,304
+Norfolk,2025-04,Possession of weapons,67
+Norfolk,2025-04,Public order,418
+Norfolk,2025-04,Robbery,25
+Norfolk,2025-04,Shoplifting,482
+Norfolk,2025-04,Theft from the person,37
+Norfolk,2025-04,Vehicle crime,153
+Norfolk,2025-04,Violence and sexual offences,2209
+Norfolk,2025-05,Anti-social behaviour,819
+Norfolk,2025-05,Bicycle theft,51
+Norfolk,2025-05,Burglary,150
+Norfolk,2025-05,Criminal damage and arson,559
+Norfolk,2025-05,Drugs,152
+Norfolk,2025-05,Other crime,133
+Norfolk,2025-05,Other theft,338
+Norfolk,2025-05,Possession of weapons,50
+Norfolk,2025-05,Public order,395
+Norfolk,2025-05,Robbery,47
+Norfolk,2025-05,Shoplifting,459
+Norfolk,2025-05,Theft from the person,24
+Norfolk,2025-05,Vehicle crime,111
+Norfolk,2025-05,Violence and sexual offences,2474
+Norfolk,2025-06,Anti-social behaviour,818
+Norfolk,2025-06,Bicycle theft,61
+Norfolk,2025-06,Burglary,184
+Norfolk,2025-06,Criminal damage and arson,509
+Norfolk,2025-06,Drugs,141
+Norfolk,2025-06,Other crime,209
+Norfolk,2025-06,Other theft,366
+Norfolk,2025-06,Possession of weapons,77
+Norfolk,2025-06,Public order,443
+Norfolk,2025-06,Robbery,51
+Norfolk,2025-06,Shoplifting,441
+Norfolk,2025-06,Theft from the person,30
+Norfolk,2025-06,Vehicle crime,119
+Norfolk,2025-06,Violence and sexual offences,2424
+Norfolk,2025-07,Anti-social behaviour,873
+Norfolk,2025-07,Bicycle theft,70
+Norfolk,2025-07,Burglary,130
+Norfolk,2025-07,Criminal damage and arson,518
+Norfolk,2025-07,Drugs,139
+Norfolk,2025-07,Other crime,156
+Norfolk,2025-07,Other theft,355
+Norfolk,2025-07,Possession of weapons,60
+Norfolk,2025-07,Public order,436
+Norfolk,2025-07,Robbery,37
+Norfolk,2025-07,Shoplifting,433
+Norfolk,2025-07,Theft from the person,31
+Norfolk,2025-07,Vehicle crime,101
+Norfolk,2025-07,Violence and sexual offences,2710
+Norfolk,2025-08,Anti-social behaviour,824
+Norfolk,2025-08,Bicycle theft,81
+Norfolk,2025-08,Burglary,168
+Norfolk,2025-08,Criminal damage and arson,517
+Norfolk,2025-08,Drugs,130
+Norfolk,2025-08,Other crime,149
+Norfolk,2025-08,Other theft,310
+Norfolk,2025-08,Possession of weapons,76
+Norfolk,2025-08,Public order,409
+Norfolk,2025-08,Robbery,48
+Norfolk,2025-08,Shoplifting,494
+Norfolk,2025-08,Theft from the person,46
+Norfolk,2025-08,Vehicle crime,120
+Norfolk,2025-08,Violence and sexual offences,2390
+Norfolk,2025-09,Anti-social behaviour,649
+Norfolk,2025-09,Bicycle theft,86
+Norfolk,2025-09,Burglary,148
+Norfolk,2025-09,Criminal damage and arson,488
+Norfolk,2025-09,Drugs,140
+Norfolk,2025-09,Other crime,163
+Norfolk,2025-09,Other theft,349
+Norfolk,2025-09,Possession of weapons,70
+Norfolk,2025-09,Public order,394
+Norfolk,2025-09,Robbery,36
+Norfolk,2025-09,Shoplifting,501
+Norfolk,2025-09,Theft from the person,28
+Norfolk,2025-09,Vehicle crime,129
+Norfolk,2025-09,Violence and sexual offences,2373
+Norfolk,2025-10,Anti-social behaviour,703
+Norfolk,2025-10,Bicycle theft,71
+Norfolk,2025-10,Burglary,132
+Norfolk,2025-10,Criminal damage and arson,450
+Norfolk,2025-10,Drugs,139
+Norfolk,2025-10,Other crime,142
+Norfolk,2025-10,Other theft,364
+Norfolk,2025-10,Possession of weapons,60
+Norfolk,2025-10,Public order,395
+Norfolk,2025-10,Robbery,25
+Norfolk,2025-10,Shoplifting,513
+Norfolk,2025-10,Theft from the person,37
+Norfolk,2025-10,Vehicle crime,134
+Norfolk,2025-10,Violence and sexual offences,2451
+Norfolk,2025-11,Anti-social behaviour,532
+Norfolk,2025-11,Bicycle theft,65
+Norfolk,2025-11,Burglary,148
+Norfolk,2025-11,Criminal damage and arson,487
+Norfolk,2025-11,Drugs,142
+Norfolk,2025-11,Other crime,159
+Norfolk,2025-11,Other theft,338
+Norfolk,2025-11,Possession of weapons,69
+Norfolk,2025-11,Public order,364
+Norfolk,2025-11,Robbery,34
+Norfolk,2025-11,Shoplifting,537
+Norfolk,2025-11,Theft from the person,25
+Norfolk,2025-11,Vehicle crime,136
+Norfolk,2025-11,Violence and sexual offences,2167
+Norfolk,2025-12,Anti-social behaviour,579
+Norfolk,2025-12,Bicycle theft,56
+Norfolk,2025-12,Burglary,143
+Norfolk,2025-12,Criminal damage and arson,479
+Norfolk,2025-12,Drugs,180
+Norfolk,2025-12,Other crime,169
+Norfolk,2025-12,Other theft,307
+Norfolk,2025-12,Possession of weapons,78
+Norfolk,2025-12,Public order,326
+Norfolk,2025-12,Robbery,26
+Norfolk,2025-12,Shoplifting,347
+Norfolk,2025-12,Theft from the person,39
+Norfolk,2025-12,Vehicle crime,147
+Norfolk,2025-12,Violence and sexual offences,2196
+Norfolk,2026-01,Anti-social behaviour,550
+Norfolk,2026-01,Bicycle theft,30
+Norfolk,2026-01,Burglary,192
+Norfolk,2026-01,Criminal damage and arson,417
+Norfolk,2026-01,Drugs,195
+Norfolk,2026-01,Other crime,123
+Norfolk,2026-01,Other theft,276
+Norfolk,2026-01,Possession of weapons,65
+Norfolk,2026-01,Public order,274
+Norfolk,2026-01,Robbery,26
+Norfolk,2026-01,Shoplifting,405
+Norfolk,2026-01,Theft from the person,30
+Norfolk,2026-01,Vehicle crime,121
+Norfolk,2026-01,Violence and sexual offences,2145
+Norfolk,2026-02,Anti-social behaviour,605
+Norfolk,2026-02,Bicycle theft,50
+Norfolk,2026-02,Burglary,126
+Norfolk,2026-02,Criminal damage and arson,403
+Norfolk,2026-02,Drugs,148
+Norfolk,2026-02,Other crime,137
+Norfolk,2026-02,Other theft,286
+Norfolk,2026-02,Possession of weapons,61
+Norfolk,2026-02,Public order,306
+Norfolk,2026-02,Robbery,37
+Norfolk,2026-02,Shoplifting,469
+Norfolk,2026-02,Theft from the person,22
+Norfolk,2026-02,Vehicle crime,117
+Norfolk,2026-02,Violence and sexual offences,1997
+Norfolk,2026-03,Anti-social behaviour,767
+Norfolk,2026-03,Bicycle theft,61
+Norfolk,2026-03,Burglary,153
+Norfolk,2026-03,Criminal damage and arson,488
+Norfolk,2026-03,Drugs,183
+Norfolk,2026-03,Other crime,156
+Norfolk,2026-03,Other theft,348
+Norfolk,2026-03,Possession of weapons,82
+Norfolk,2026-03,Public order,391
+Norfolk,2026-03,Robbery,35
+Norfolk,2026-03,Shoplifting,480
+Norfolk,2026-03,Theft from the person,18
+Norfolk,2026-03,Vehicle crime,118
+Norfolk,2026-03,Violence and sexual offences,2400
+Norfolk,2026-04,Anti-social behaviour,808
+Norfolk,2026-04,Bicycle theft,49
+Norfolk,2026-04,Burglary,112
+Norfolk,2026-04,Criminal damage and arson,508
+Norfolk,2026-04,Drugs,154
+Norfolk,2026-04,Other crime,149
+Norfolk,2026-04,Other theft,323
+Norfolk,2026-04,Possession of weapons,62
+Norfolk,2026-04,Public order,372
+Norfolk,2026-04,Robbery,37
+Norfolk,2026-04,Shoplifting,497
+Norfolk,2026-04,Theft from the person,24
+Norfolk,2026-04,Vehicle crime,94
+Norfolk,2026-04,Violence and sexual offences,2257
+Norfolk,2026-05,Anti-social behaviour,978
+Norfolk,2026-05,Bicycle theft,67
+Norfolk,2026-05,Burglary,116
+Norfolk,2026-05,Criminal damage and arson,568
+Norfolk,2026-05,Drugs,145
+Norfolk,2026-05,Other crime,168
+Norfolk,2026-05,Other theft,345
+Norfolk,2026-05,Possession of weapons,68
+Norfolk,2026-05,Public order,417
+Norfolk,2026-05,Robbery,29
+Norfolk,2026-05,Shoplifting,480
+Norfolk,2026-05,Theft from the person,29
+Norfolk,2026-05,Vehicle crime,85
+Norfolk,2026-05,Violence and sexual offences,2391
+Suffolk,2023-06,Anti-social behaviour,803
+Suffolk,2023-06,Bicycle theft,65
+Suffolk,2023-06,Burglary,144
+Suffolk,2023-06,Criminal damage and arson,430
+Suffolk,2023-06,Drugs,114
+Suffolk,2023-06,Other crime,106
+Suffolk,2023-06,Other theft,318
+Suffolk,2023-06,Possession of weapons,47
+Suffolk,2023-06,Public order,324
+Suffolk,2023-06,Robbery,18
+Suffolk,2023-06,Shoplifting,280
+Suffolk,2023-06,Theft from the person,27
+Suffolk,2023-06,Vehicle crime,118
+Suffolk,2023-06,Violence and sexual offences,1864
+Suffolk,2023-07,Anti-social behaviour,878
+Suffolk,2023-07,Bicycle theft,48
+Suffolk,2023-07,Burglary,158
+Suffolk,2023-07,Criminal damage and arson,434
+Suffolk,2023-07,Drugs,105
+Suffolk,2023-07,Other crime,139
+Suffolk,2023-07,Other theft,324
+Suffolk,2023-07,Possession of weapons,45
+Suffolk,2023-07,Public order,353
+Suffolk,2023-07,Robbery,25
+Suffolk,2023-07,Shoplifting,339
+Suffolk,2023-07,Theft from the person,24
+Suffolk,2023-07,Vehicle crime,146
+Suffolk,2023-07,Violence and sexual offences,1951
+Suffolk,2023-08,Anti-social behaviour,795
+Suffolk,2023-08,Bicycle theft,54
+Suffolk,2023-08,Burglary,138
+Suffolk,2023-08,Criminal damage and arson,455
+Suffolk,2023-08,Drugs,100
+Suffolk,2023-08,Other crime,98
+Suffolk,2023-08,Other theft,311
+Suffolk,2023-08,Possession of weapons,66
+Suffolk,2023-08,Public order,366
+Suffolk,2023-08,Robbery,16
+Suffolk,2023-08,Shoplifting,303
+Suffolk,2023-08,Theft from the person,33
+Suffolk,2023-08,Vehicle crime,203
+Suffolk,2023-08,Violence and sexual offences,1734
+Suffolk,2023-09,Anti-social behaviour,653
+Suffolk,2023-09,Bicycle theft,39
+Suffolk,2023-09,Burglary,123
+Suffolk,2023-09,Criminal damage and arson,414
+Suffolk,2023-09,Drugs,119
+Suffolk,2023-09,Other crime,119
+Suffolk,2023-09,Other theft,321
+Suffolk,2023-09,Possession of weapons,47
+Suffolk,2023-09,Public order,403
+Suffolk,2023-09,Robbery,30
+Suffolk,2023-09,Shoplifting,260
+Suffolk,2023-09,Theft from the person,19
+Suffolk,2023-09,Vehicle crime,168
+Suffolk,2023-09,Violence and sexual offences,1984
+Suffolk,2023-10,Anti-social behaviour,449
+Suffolk,2023-10,Bicycle theft,37
+Suffolk,2023-10,Burglary,192
+Suffolk,2023-10,Criminal damage and arson,434
+Suffolk,2023-10,Drugs,96
+Suffolk,2023-10,Other crime,98
+Suffolk,2023-10,Other theft,262
+Suffolk,2023-10,Possession of weapons,57
+Suffolk,2023-10,Public order,390
+Suffolk,2023-10,Robbery,15
+Suffolk,2023-10,Shoplifting,284
+Suffolk,2023-10,Theft from the person,29
+Suffolk,2023-10,Vehicle crime,143
+Suffolk,2023-10,Violence and sexual offences,1884
+Suffolk,2023-11,Anti-social behaviour,341
+Suffolk,2023-11,Bicycle theft,31
+Suffolk,2023-11,Burglary,165
+Suffolk,2023-11,Criminal damage and arson,372
+Suffolk,2023-11,Drugs,92
+Suffolk,2023-11,Other crime,96
+Suffolk,2023-11,Other theft,282
+Suffolk,2023-11,Possession of weapons,46
+Suffolk,2023-11,Public order,333
+Suffolk,2023-11,Robbery,20
+Suffolk,2023-11,Shoplifting,330
+Suffolk,2023-11,Theft from the person,28
+Suffolk,2023-11,Vehicle crime,166
+Suffolk,2023-11,Violence and sexual offences,1781
+Suffolk,2023-12,Anti-social behaviour,314
+Suffolk,2023-12,Bicycle theft,28
+Suffolk,2023-12,Burglary,178
+Suffolk,2023-12,Criminal damage and arson,417
+Suffolk,2023-12,Drugs,92
+Suffolk,2023-12,Other crime,93
+Suffolk,2023-12,Other theft,301
+Suffolk,2023-12,Possession of weapons,38
+Suffolk,2023-12,Public order,272
+Suffolk,2023-12,Robbery,15
+Suffolk,2023-12,Shoplifting,258
+Suffolk,2023-12,Theft from the person,24
+Suffolk,2023-12,Vehicle crime,156
+Suffolk,2023-12,Violence and sexual offences,1791
+Suffolk,2024-01,Anti-social behaviour,297
+Suffolk,2024-01,Bicycle theft,30
+Suffolk,2024-01,Burglary,151
+Suffolk,2024-01,Criminal damage and arson,378
+Suffolk,2024-01,Drugs,102
+Suffolk,2024-01,Other crime,101
+Suffolk,2024-01,Other theft,293
+Suffolk,2024-01,Possession of weapons,60
+Suffolk,2024-01,Public order,266
+Suffolk,2024-01,Robbery,23
+Suffolk,2024-01,Shoplifting,285
+Suffolk,2024-01,Theft from the person,36
+Suffolk,2024-01,Vehicle crime,154
+Suffolk,2024-01,Violence and sexual offences,1773
+Suffolk,2024-02,Anti-social behaviour,304
+Suffolk,2024-02,Bicycle theft,39
+Suffolk,2024-02,Burglary,133
+Suffolk,2024-02,Criminal damage and arson,405
+Suffolk,2024-02,Drugs,102
+Suffolk,2024-02,Other crime,90
+Suffolk,2024-02,Other theft,285
+Suffolk,2024-02,Possession of weapons,50
+Suffolk,2024-02,Public order,304
+Suffolk,2024-02,Robbery,16
+Suffolk,2024-02,Shoplifting,246
+Suffolk,2024-02,Theft from the person,28
+Suffolk,2024-02,Vehicle crime,188
+Suffolk,2024-02,Violence and sexual offences,1679
+Suffolk,2024-03,Anti-social behaviour,358
+Suffolk,2024-03,Bicycle theft,31
+Suffolk,2024-03,Burglary,158
+Suffolk,2024-03,Criminal damage and arson,419
+Suffolk,2024-03,Drugs,109
+Suffolk,2024-03,Other crime,135
+Suffolk,2024-03,Other theft,274
+Suffolk,2024-03,Possession of weapons,42
+Suffolk,2024-03,Public order,345
+Suffolk,2024-03,Robbery,15
+Suffolk,2024-03,Shoplifting,290
+Suffolk,2024-03,Theft from the person,45
+Suffolk,2024-03,Vehicle crime,163
+Suffolk,2024-03,Violence and sexual offences,1777
+Suffolk,2024-04,Anti-social behaviour,358
+Suffolk,2024-04,Bicycle theft,31
+Suffolk,2024-04,Burglary,183
+Suffolk,2024-04,Criminal damage and arson,446
+Suffolk,2024-04,Drugs,106
+Suffolk,2024-04,Other crime,124
+Suffolk,2024-04,Other theft,313
+Suffolk,2024-04,Possession of weapons,52
+Suffolk,2024-04,Public order,303
+Suffolk,2024-04,Robbery,21
+Suffolk,2024-04,Shoplifting,377
+Suffolk,2024-04,Theft from the person,15
+Suffolk,2024-04,Vehicle crime,231
+Suffolk,2024-04,Violence and sexual offences,1667
+Suffolk,2024-05,Anti-social behaviour,374
+Suffolk,2024-05,Bicycle theft,49
+Suffolk,2024-05,Burglary,178
+Suffolk,2024-05,Criminal damage and arson,436
+Suffolk,2024-05,Drugs,100
+Suffolk,2024-05,Other crime,121
+Suffolk,2024-05,Other theft,319
+Suffolk,2024-05,Possession of weapons,63
+Suffolk,2024-05,Public order,326
+Suffolk,2024-05,Robbery,11
+Suffolk,2024-05,Shoplifting,302
+Suffolk,2024-05,Theft from the person,31
+Suffolk,2024-05,Vehicle crime,173
+Suffolk,2024-05,Violence and sexual offences,1875
+Suffolk,2024-06,Anti-social behaviour,415
+Suffolk,2024-06,Bicycle theft,53
+Suffolk,2024-06,Burglary,158
+Suffolk,2024-06,Criminal damage and arson,447
+Suffolk,2024-06,Drugs,123
+Suffolk,2024-06,Other crime,105
+Suffolk,2024-06,Other theft,320
+Suffolk,2024-06,Possession of weapons,53
+Suffolk,2024-06,Public order,319
+Suffolk,2024-06,Robbery,18
+Suffolk,2024-06,Shoplifting,295
+Suffolk,2024-06,Theft from the person,33
+Suffolk,2024-06,Vehicle crime,132
+Suffolk,2024-06,Violence and sexual offences,1912
+Suffolk,2024-07,Anti-social behaviour,398
+Suffolk,2024-07,Bicycle theft,47
+Suffolk,2024-07,Burglary,158
+Suffolk,2024-07,Criminal damage and arson,416
+Suffolk,2024-07,Drugs,87
+Suffolk,2024-07,Other crime,109
+Suffolk,2024-07,Other theft,315
+Suffolk,2024-07,Possession of weapons,47
+Suffolk,2024-07,Public order,371
+Suffolk,2024-07,Robbery,17
+Suffolk,2024-07,Shoplifting,298
+Suffolk,2024-07,Theft from the person,39
+Suffolk,2024-07,Vehicle crime,143
+Suffolk,2024-07,Violence and sexual offences,1837
+Suffolk,2024-08,Anti-social behaviour,425
+Suffolk,2024-08,Bicycle theft,23
+Suffolk,2024-08,Burglary,132
+Suffolk,2024-08,Criminal damage and arson,386
+Suffolk,2024-08,Drugs,88
+Suffolk,2024-08,Other crime,99
+Suffolk,2024-08,Other theft,291
+Suffolk,2024-08,Possession of weapons,48
+Suffolk,2024-08,Public order,305
+Suffolk,2024-08,Robbery,13
+Suffolk,2024-08,Shoplifting,350
+Suffolk,2024-08,Theft from the person,20
+Suffolk,2024-08,Vehicle crime,161
+Suffolk,2024-08,Violence and sexual offences,1792
+Suffolk,2024-09,Anti-social behaviour,351
+Suffolk,2024-09,Bicycle theft,31
+Suffolk,2024-09,Burglary,178
+Suffolk,2024-09,Criminal damage and arson,378
+Suffolk,2024-09,Drugs,101
+Suffolk,2024-09,Other crime,124
+Suffolk,2024-09,Other theft,272
+Suffolk,2024-09,Possession of weapons,53
+Suffolk,2024-09,Public order,318
+Suffolk,2024-09,Robbery,21
+Suffolk,2024-09,Shoplifting,285
+Suffolk,2024-09,Theft from the person,26
+Suffolk,2024-09,Vehicle crime,159
+Suffolk,2024-09,Violence and sexual offences,1813
+Suffolk,2024-10,Anti-social behaviour,267
+Suffolk,2024-10,Bicycle theft,45
+Suffolk,2024-10,Burglary,151
+Suffolk,2024-10,Criminal damage and arson,402
+Suffolk,2024-10,Drugs,107
+Suffolk,2024-10,Other crime,134
+Suffolk,2024-10,Other theft,311
+Suffolk,2024-10,Possession of weapons,56
+Suffolk,2024-10,Public order,320
+Suffolk,2024-10,Robbery,21
+Suffolk,2024-10,Shoplifting,344
+Suffolk,2024-10,Theft from the person,26
+Suffolk,2024-10,Vehicle crime,172
+Suffolk,2024-10,Violence and sexual offences,1867
+Suffolk,2024-11,Anti-social behaviour,256
+Suffolk,2024-11,Bicycle theft,37
+Suffolk,2024-11,Burglary,172
+Suffolk,2024-11,Criminal damage and arson,374
+Suffolk,2024-11,Drugs,105
+Suffolk,2024-11,Other crime,124
+Suffolk,2024-11,Other theft,312
+Suffolk,2024-11,Possession of weapons,48
+Suffolk,2024-11,Public order,279
+Suffolk,2024-11,Robbery,27
+Suffolk,2024-11,Shoplifting,311
+Suffolk,2024-11,Theft from the person,29
+Suffolk,2024-11,Vehicle crime,136
+Suffolk,2024-11,Violence and sexual offences,1682
+Suffolk,2024-12,Anti-social behaviour,184
+Suffolk,2024-12,Bicycle theft,40
+Suffolk,2024-12,Burglary,141
+Suffolk,2024-12,Criminal damage and arson,416
+Suffolk,2024-12,Drugs,115
+Suffolk,2024-12,Other crime,111
+Suffolk,2024-12,Other theft,308
+Suffolk,2024-12,Possession of weapons,36
+Suffolk,2024-12,Public order,193
+Suffolk,2024-12,Robbery,13
+Suffolk,2024-12,Shoplifting,273
+Suffolk,2024-12,Theft from the person,19
+Suffolk,2024-12,Vehicle crime,157
+Suffolk,2024-12,Violence and sexual offences,1575
+Suffolk,2025-01,Anti-social behaviour,207
+Suffolk,2025-01,Bicycle theft,39
+Suffolk,2025-01,Burglary,174
+Suffolk,2025-01,Criminal damage and arson,318
+Suffolk,2025-01,Drugs,118
+Suffolk,2025-01,Other crime,135
+Suffolk,2025-01,Other theft,275
+Suffolk,2025-01,Possession of weapons,51
+Suffolk,2025-01,Public order,212
+Suffolk,2025-01,Robbery,22
+Suffolk,2025-01,Shoplifting,298
+Suffolk,2025-01,Theft from the person,15
+Suffolk,2025-01,Vehicle crime,192
+Suffolk,2025-01,Violence and sexual offences,1610
+Suffolk,2025-02,Anti-social behaviour,197
+Suffolk,2025-02,Bicycle theft,27
+Suffolk,2025-02,Burglary,147
+Suffolk,2025-02,Criminal damage and arson,322
+Suffolk,2025-02,Drugs,108
+Suffolk,2025-02,Other crime,107
+Suffolk,2025-02,Other theft,252
+Suffolk,2025-02,Possession of weapons,48
+Suffolk,2025-02,Public order,255
+Suffolk,2025-02,Robbery,16
+Suffolk,2025-02,Shoplifting,317
+Suffolk,2025-02,Theft from the person,25
+Suffolk,2025-02,Vehicle crime,132
+Suffolk,2025-02,Violence and sexual offences,1498
+Suffolk,2025-03,Anti-social behaviour,296
+Suffolk,2025-03,Bicycle theft,40
+Suffolk,2025-03,Burglary,153
+Suffolk,2025-03,Criminal damage and arson,353
+Suffolk,2025-03,Drugs,135
+Suffolk,2025-03,Other crime,144
+Suffolk,2025-03,Other theft,282
+Suffolk,2025-03,Possession of weapons,60
+Suffolk,2025-03,Public order,286
+Suffolk,2025-03,Robbery,18
+Suffolk,2025-03,Shoplifting,350
+Suffolk,2025-03,Theft from the person,20
+Suffolk,2025-03,Vehicle crime,204
+Suffolk,2025-03,Violence and sexual offences,1747
+Suffolk,2025-04,Anti-social behaviour,362
+Suffolk,2025-04,Bicycle theft,27
+Suffolk,2025-04,Burglary,145
+Suffolk,2025-04,Criminal damage and arson,372
+Suffolk,2025-04,Drugs,120
+Suffolk,2025-04,Other crime,126
+Suffolk,2025-04,Other theft,265
+Suffolk,2025-04,Possession of weapons,58
+Suffolk,2025-04,Public order,263
+Suffolk,2025-04,Robbery,16
+Suffolk,2025-04,Shoplifting,304
+Suffolk,2025-04,Theft from the person,25
+Suffolk,2025-04,Vehicle crime,181
+Suffolk,2025-04,Violence and sexual offences,1651
+Suffolk,2025-05,Anti-social behaviour,369
+Suffolk,2025-05,Bicycle theft,37
+Suffolk,2025-05,Burglary,115
+Suffolk,2025-05,Criminal damage and arson,396
+Suffolk,2025-05,Drugs,97
+Suffolk,2025-05,Other crime,126
+Suffolk,2025-05,Other theft,253
+Suffolk,2025-05,Possession of weapons,50
+Suffolk,2025-05,Public order,297
+Suffolk,2025-05,Robbery,18
+Suffolk,2025-05,Shoplifting,322
+Suffolk,2025-05,Theft from the person,20
+Suffolk,2025-05,Vehicle crime,140
+Suffolk,2025-05,Violence and sexual offences,1808
+Suffolk,2025-06,Anti-social behaviour,432
+Suffolk,2025-06,Bicycle theft,49
+Suffolk,2025-06,Burglary,123
+Suffolk,2025-06,Criminal damage and arson,405
+Suffolk,2025-06,Drugs,109
+Suffolk,2025-06,Other crime,113
+Suffolk,2025-06,Other theft,330
+Suffolk,2025-06,Possession of weapons,69
+Suffolk,2025-06,Public order,332
+Suffolk,2025-06,Robbery,19
+Suffolk,2025-06,Shoplifting,332
+Suffolk,2025-06,Theft from the person,26
+Suffolk,2025-06,Vehicle crime,124
+Suffolk,2025-06,Violence and sexual offences,1874
+Suffolk,2025-07,Anti-social behaviour,468
+Suffolk,2025-07,Bicycle theft,51
+Suffolk,2025-07,Burglary,139
+Suffolk,2025-07,Criminal damage and arson,436
+Suffolk,2025-07,Drugs,115
+Suffolk,2025-07,Other crime,98
+Suffolk,2025-07,Other theft,311
+Suffolk,2025-07,Possession of weapons,63
+Suffolk,2025-07,Public order,354
+Suffolk,2025-07,Robbery,32
+Suffolk,2025-07,Shoplifting,328
+Suffolk,2025-07,Theft from the person,26
+Suffolk,2025-07,Vehicle crime,127
+Suffolk,2025-07,Violence and sexual offences,2026
+Suffolk,2025-08,Anti-social behaviour,450
+Suffolk,2025-08,Bicycle theft,42
+Suffolk,2025-08,Burglary,142
+Suffolk,2025-08,Criminal damage and arson,378
+Suffolk,2025-08,Drugs,129
+Suffolk,2025-08,Other crime,100
+Suffolk,2025-08,Other theft,285
+Suffolk,2025-08,Possession of weapons,61
+Suffolk,2025-08,Public order,271
+Suffolk,2025-08,Robbery,22
+Suffolk,2025-08,Shoplifting,315
+Suffolk,2025-08,Theft from the person,17
+Suffolk,2025-08,Vehicle crime,172
+Suffolk,2025-08,Violence and sexual offences,1738
+Suffolk,2025-09,Anti-social behaviour,403
+Suffolk,2025-09,Bicycle theft,41
+Suffolk,2025-09,Burglary,121
+Suffolk,2025-09,Criminal damage and arson,377
+Suffolk,2025-09,Drugs,107
+Suffolk,2025-09,Other crime,130
+Suffolk,2025-09,Other theft,240
+Suffolk,2025-09,Possession of weapons,57
+Suffolk,2025-09,Public order,245
+Suffolk,2025-09,Robbery,30
+Suffolk,2025-09,Shoplifting,295
+Suffolk,2025-09,Theft from the person,13
+Suffolk,2025-09,Vehicle crime,116
+Suffolk,2025-09,Violence and sexual offences,1759
+Suffolk,2025-10,Anti-social behaviour,361
+Suffolk,2025-10,Bicycle theft,27
+Suffolk,2025-10,Burglary,119
+Suffolk,2025-10,Criminal damage and arson,373
+Suffolk,2025-10,Drugs,107
+Suffolk,2025-10,Other crime,147
+Suffolk,2025-10,Other theft,270
+Suffolk,2025-10,Possession of weapons,68
+Suffolk,2025-10,Public order,240
+Suffolk,2025-10,Robbery,24
+Suffolk,2025-10,Shoplifting,376
+Suffolk,2025-10,Theft from the person,19
+Suffolk,2025-10,Vehicle crime,150
+Suffolk,2025-10,Violence and sexual offences,1960
+Suffolk,2025-11,Anti-social behaviour,235
+Suffolk,2025-11,Bicycle theft,20
+Suffolk,2025-11,Burglary,155
+Suffolk,2025-11,Criminal damage and arson,310
+Suffolk,2025-11,Drugs,120
+Suffolk,2025-11,Other crime,131
+Suffolk,2025-11,Other theft,236
+Suffolk,2025-11,Possession of weapons,50
+Suffolk,2025-11,Public order,211
+Suffolk,2025-11,Robbery,28
+Suffolk,2025-11,Shoplifting,395
+Suffolk,2025-11,Theft from the person,22
+Suffolk,2025-11,Vehicle crime,179
+Suffolk,2025-11,Violence and sexual offences,1634
+Suffolk,2025-12,Anti-social behaviour,220
+Suffolk,2025-12,Bicycle theft,28
+Suffolk,2025-12,Burglary,168
+Suffolk,2025-12,Criminal damage and arson,357
+Suffolk,2025-12,Drugs,106
+Suffolk,2025-12,Other crime,142
+Suffolk,2025-12,Other theft,279
+Suffolk,2025-12,Possession of weapons,44
+Suffolk,2025-12,Public order,212
+Suffolk,2025-12,Robbery,18
+Suffolk,2025-12,Shoplifting,334
+Suffolk,2025-12,Theft from the person,31
+Suffolk,2025-12,Vehicle crime,229
+Suffolk,2025-12,Violence and sexual offences,1624
+Suffolk,2026-01,Anti-social behaviour,238
+Suffolk,2026-01,Bicycle theft,22
+Suffolk,2026-01,Burglary,212
+Suffolk,2026-01,Criminal damage and arson,352
+Suffolk,2026-01,Drugs,100
+Suffolk,2026-01,Other crime,122
+Suffolk,2026-01,Other theft,237
+Suffolk,2026-01,Possession of weapons,53
+Suffolk,2026-01,Public order,176
+Suffolk,2026-01,Robbery,30
+Suffolk,2026-01,Shoplifting,353
+Suffolk,2026-01,Theft from the person,21
+Suffolk,2026-01,Vehicle crime,206
+Suffolk,2026-01,Violence and sexual offences,1835
+Suffolk,2026-02,Anti-social behaviour,277
+Suffolk,2026-02,Bicycle theft,24
+Suffolk,2026-02,Burglary,165
+Suffolk,2026-02,Criminal damage and arson,308
+Suffolk,2026-02,Drugs,92
+Suffolk,2026-02,Other crime,121
+Suffolk,2026-02,Other theft,227
+Suffolk,2026-02,Possession of weapons,54
+Suffolk,2026-02,Public order,184
+Suffolk,2026-02,Robbery,17
+Suffolk,2026-02,Shoplifting,363
+Suffolk,2026-02,Theft from the person,17
+Suffolk,2026-02,Vehicle crime,190
+Suffolk,2026-02,Violence and sexual offences,1612
+Suffolk,2026-03,Anti-social behaviour,289
+Suffolk,2026-03,Bicycle theft,42
+Suffolk,2026-03,Burglary,140
+Suffolk,2026-03,Criminal damage and arson,380
+Suffolk,2026-03,Drugs,92
+Suffolk,2026-03,Other crime,126
+Suffolk,2026-03,Other theft,292
+Suffolk,2026-03,Possession of weapons,74
+Suffolk,2026-03,Public order,249
+Suffolk,2026-03,Robbery,28
+Suffolk,2026-03,Shoplifting,467
+Suffolk,2026-03,Theft from the person,13
+Suffolk,2026-03,Vehicle crime,178
+Suffolk,2026-03,Violence and sexual offences,1755
+Suffolk,2026-04,Anti-social behaviour,336
+Suffolk,2026-04,Bicycle theft,42
+Suffolk,2026-04,Burglary,131
+Suffolk,2026-04,Criminal damage and arson,388
+Suffolk,2026-04,Drugs,116
+Suffolk,2026-04,Other crime,119
+Suffolk,2026-04,Other theft,315
+Suffolk,2026-04,Possession of weapons,53
+Suffolk,2026-04,Public order,261
+Suffolk,2026-04,Robbery,26
+Suffolk,2026-04,Shoplifting,401
+Suffolk,2026-04,Theft from the person,23
+Suffolk,2026-04,Vehicle crime,148
+Suffolk,2026-04,Violence and sexual offences,1700
+Suffolk,2026-05,Anti-social behaviour,379
+Suffolk,2026-05,Bicycle theft,39
+Suffolk,2026-05,Burglary,144
+Suffolk,2026-05,Criminal damage and arson,456
+Suffolk,2026-05,Drugs,99
+Suffolk,2026-05,Other crime,107
+Suffolk,2026-05,Other theft,272
+Suffolk,2026-05,Possession of weapons,63
+Suffolk,2026-05,Public order,253
+Suffolk,2026-05,Robbery,20
+Suffolk,2026-05,Shoplifting,418
+Suffolk,2026-05,Theft from the person,15
+Suffolk,2026-05,Vehicle crime,120
+Suffolk,2026-05,Violence and sexual offences,1879

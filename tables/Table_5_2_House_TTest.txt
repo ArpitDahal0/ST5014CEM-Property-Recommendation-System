@@ -1,0 +1,12 @@
+
+	Welch Two Sample t-test
+
+data:  price by county
+t = -9.264, df = 96688, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group NORFOLK and group SUFFOLK is not equal to 0
+95 percent confidence interval:
+ -40982.53 -26669.35
+sample estimates:
+mean in group NORFOLK mean in group SUFFOLK 
+             321796.2              355622.1 
+

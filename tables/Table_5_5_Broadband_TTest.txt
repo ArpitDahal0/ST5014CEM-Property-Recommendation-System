@@ -1,0 +1,12 @@
+
+	Welch Two Sample t-test
+
+data:  average_download_speed_mbit_s by county
+t = -1.1219, df = 36164, p-value = 0.2619
+alternative hypothesis: true difference in means between group NORFOLK and group SUFFOLK is not equal to 0
+95 percent confidence interval:
+ -0.6657194  0.1810338
+sample estimates:
+mean in group NORFOLK mean in group SUFFOLK 
+             35.61522              35.85756 
+
